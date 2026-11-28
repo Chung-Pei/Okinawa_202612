@@ -71,7 +71,7 @@ window.GUIDE_EXTRAS = {
     priority: [
       "Day2 午餐 L LOTA：務必訂位——TableCheck 線上可訂或電話 0980-51-5031；14:00 抵達距 L.O. 僅 30 分鐘，註明素食＋爭取提早入座。",
       "Day2 晚餐 TO-PU：訂位政策不明，出發前先電話 050-1039-1527 確認可否訂位；點餐確認湯頭無鰹だし；僅收現金。",
-      "Day3 晚餐三家可訂位：Bollywood Dreams（官網或 098-926-0977；週四公休）、Esparza's Tacos（098-926-1888，Retty 標示可訂位）、Calif Kitchen（098-926-1010，座位限時 90 分）。午餐三家（アイタル食堂／ナカラマサラ／楽家）訂位方式未能查證，建議 IG DM 直接詢問。",
+      "Day3 晚餐三家可訂位：Bollywood Dreams（官網或 098-926-0977；週四公休）、Esparza's Tacos（098-926-1888，Retty 標示可訂位）、Calif Kitchen（098-926-1010，座位限時 90 分）。Day3 B 隊午餐藏壽司名護店：已訂位完成（預約編號 261，12/20 13:00、3 人；到店受付機選「予約あり」報到）。",
       "喜菜ハウス瀬底（Day1／Day2 備案）：營業狀態未能查證；僅在行前電話確認有營業後才列入。",
       "出發前 1–2 週用 Google Maps 實查所有店家的最新評分與營業時間。"
     ]
@@ -83,6 +83,10 @@ window.GUIDE_EXTRAS = {
       { name: "黑潮之海給餌解說", info: "每日 9:30、15:00、17:00", link: "churaumi.okinawa" },
       { name: "Neo Park Okinawa", info: "全年無休 9:30–17:30（入園截止 17:00）；大人 ¥1,600／小孩 ¥800；輕便鐵道首班 10:30", link: "neopark.co.jp" },
       { name: "JUNGLIA", info: "營業時間請依官方行事曆 junglia.jp/calendar（10 月底公布確定版）；大人 ¥6,930／小孩 ¥4,950，建議官網事先網購", link: "junglia.jp/calendar" },
+      { name: "Birthday 名護店", info: "10:00–20:00；Pocket Plaza 名護內（字名護 4558-8）；電話 0980-50-9267", link: "" },
+      { name: "藏壽司 沖縄名護店", info: "11:00–23:00；一盤 ¥115 起；停車 254 台；Day3 午餐已訂位（預約編號 261，13:00、3 人）", link: "www.kurasushi.co.jp" },
+      { name: "名護鳳梨園", info: "10:00–18:00（最後入園 17:30）；大人 ¥1,500／4–15 歲 ¥800／3 歲免費；停車免費（約 200 台）", link: "www.nagopine.com" },
+      { name: "Starbucks 名護 21 世紀之森公園 Akemio Terrace 店", info: "07:30–21:00；名護市宮里 2-2 海の棟 2；電話 0980-43-0762；Day3 15:30 全團會合點", link: "" },
       { name: "道の駅許田", info: "08:30–19:00 全年無休", link: "yanbaru-b.co.jp" },
       { name: "萬座毛", info: "11–2月 08:00–19:00；觀覽費 100 日圓", link: "" },
       { name: "沖繩兒童王國", info: "9:30–17:30（16:30 停止入園）；週二休園（12/21 一正常開園）；大人 ¥1,000／高校生 ¥500／15 歲以下免費", link: "okzm.jp" },
