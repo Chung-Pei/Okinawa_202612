@@ -389,6 +389,30 @@ window.RESTAURANT_GUIDE = {
     day4: {
       meals: [
         {
+          id: "day4-breakfast",
+          label: "早餐",
+          time: "08:45",
+          location: "北谷美國村（Depot Island Seaside 大樓 3F）",
+          fit: "海景早餐",
+          strategy: "THE CALIF KITCHEN OKINAWA 海景早餐；需電話訂位才能指定座位，訂位註明 6 大 2 小、海景室內沙發座。",
+          options: [
+            {
+              rank: "①首選",
+              name: "THE CALIF KITCHEN OKINAWA",
+              rating: "★4.5",
+              dietary: "健康輕食（蛋奶素可應付）",
+              address: "北谷町美浜9-21 デポアイランド シーサイドビル 3F",
+              phone: "098-926-1010",
+              hours: "每日 08:00–22:00（早餐至 11:00）",
+              highlights: ["海景第一排", "室內沙發座", "遊戲區、授乳室"],
+              detail: "海景第一排；親子設施完善（遊戲區、授乳室）。人均約 ¥1,500。無明確素食菜單，點餐時出示日文溝通句確認食材。",
+              caution: "指定座位需電話訂位（098-926-1010）：6 大 2 小、看得到海的室內沙發座（勿露台座，12 月海風）；座位限 90 分鐘。",
+              website: "http://thecalifkitchen.okinawa/",
+              query: "The Calif Kitchen Okinawa"
+            }
+          ]
+        },
+        {
           id: "day4-lunch",
           label: "午餐",
           time: "12:00",
@@ -440,7 +464,7 @@ window.RESTAURANT_GUIDE = {
         {
           id: "day4-dinner",
           label: "晚餐",
-          time: "18:40",
+          time: "18:00",
           location: "國際通（步行自 HOTEL ANTEROOM NAHA 前島前往）",
           fit: "國際通（步行可達）",
           strategy: "Tamatebako 為唯一「純素＋4.7 星＋週一晚間營業」；建議鎖定。",

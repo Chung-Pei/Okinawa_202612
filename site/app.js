@@ -15,7 +15,7 @@
     day1: { ots: "10:20", umikaji: "12:00", gyomu: "13:40", manzamo: "15:10", kyoda: "16:30", ala: "18:00" },
     day2: { ala: "07:30", churaumi: "08:30", kouri: "14:00", "ala-return": "16:30" },
     day3: { ala: "08:40", neopark: "09:30", junglia: "10:00", "birthday-nago": "11:40", "kurazushi-nago": "13:00", "pineapple-park": "14:00", "starbucks-akemio": "15:30", "american-village": "17:00", lagent: "20:30" },
-    day4: { lagent: "07:30", "childrens-kingdom": "09:30", rycom: "12:00", minatogawa: "15:00", naminoue: "16:00", anteroom: "16:35", kokusai: "18:00" },
+    day4: { lagent: "08:30", "calif-kitchen": "08:45", rycom: "10:00", futenma: "13:20", minatogawa: "14:05", naminoue: "15:30", anteroom: "16:30", kokusai: "18:00" },
     day5: { anteroom: "07:30", "ots-return": "08:20", iias: "09:30", airport: "14:50" }
   };
 
