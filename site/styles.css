@@ -286,7 +286,7 @@ h1 em { color: var(--teal); font-style: normal; }
 .restaurant-rank { display: inline-flex; align-items: center; min-height: 28px; padding: 0.25rem 0.48rem; color: var(--teal-deep); background: var(--teal-soft); border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 900; line-height: 1.2; white-space: nowrap; }
 .restaurant-rank.is-warning { color: #8a4c0c; background: var(--orange-soft); }
 .restaurant-summary-copy { min-width: 0; }
-.restaurant-summary-copy strong, .restaurant-summary-copy span { display: block; overflow: hidden; text-overflow: ellipsis; }
+.restaurant-summary-copy strong, .restaurant-summary-copy span { display: block; overflow-wrap: anywhere; }
 .restaurant-summary-copy strong { color: var(--navy); font-size: 1.02rem; line-height: 1.35; white-space: normal; }
 .restaurant-summary-copy span { margin-top: 0.14rem; color: var(--muted); font-size: 0.88rem; white-space: normal; }
 .restaurant-chevron { width: 20px; height: 20px; color: var(--teal); fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; transition: transform 180ms var(--ease-luxury); }
@@ -409,7 +409,7 @@ h1 em { color: var(--teal); font-style: normal; }
 .map-stop-card:nth-child(2n) .map-stop-thumb { background: linear-gradient(145deg, #5a82ae, #294c79 55%, #becdce); }
 .map-stop-card:nth-child(3n) .map-stop-thumb { background: linear-gradient(145deg, #d29457, #8b4e3e 58%, #264f5e); }
 .map-stop-copy { min-width: 0; }
-.map-stop-copy strong, .map-stop-status, .map-stop-time { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.map-stop-copy strong, .map-stop-status, .map-stop-time { display: block; overflow-wrap: anywhere; }
 .map-stop-copy strong { margin-bottom: 0.18rem; color: #f7fcfb; font-size: 0.95rem; line-height: 1.35; white-space: normal; }
 .map-stop-time { color: #b9c7c1; font-size: 0.85rem; font-weight: 800; }
 .map-stop-status { color: #8ea49e; font-size: 0.85rem; }
@@ -784,5 +784,4 @@ input:focus, textarea:focus { outline: 2px solid var(--teal); outline-offset: 1p
 .foldable[open] > summary::after { transform: rotate(225deg); }
 .foldable .foldable-body { padding: 0 0.9rem 0.9rem; }
 .foldable .foldable-body p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.7; }
-.timeline-more { margin-top: 0.5rem; }
 .restaurant-summary-phone { display: block; margin-top: 0.15rem; color: var(--teal-deep); font-size: 0.85rem; font-weight: 800; }

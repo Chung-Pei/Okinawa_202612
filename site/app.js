@@ -147,12 +147,7 @@
   function renderTimeline(day) {
     $("#timeline").innerHTML = day.schedule.map((item) => {
       const detail = item.detail || "";
-      const folded = detail.length > 60;
-      const preview = folded ? `${detail.slice(0, 48)}…` : detail;
-      const detailHtml = folded
-        ? `<p class="timeline-detail">${escapeHtml(preview)}</p>
-           ${foldable("展開詳情", `<p>${escapeHtml(detail)}</p>`, "timeline-more")}`
-        : `<p class="timeline-detail">${escapeHtml(detail)}</p>`;
+      const detailHtml = `<p class="timeline-detail">${escapeHtml(detail)}</p>`;
       return `
       <article class="timeline-item is-${escapeHtml(item.type || "source")}">
         <div class="timeline-time">${escapeHtml(item.time)}</div>
@@ -979,18 +974,12 @@
     const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush }[tabId];
     if (!special) return "";
     const briefs = {
-      rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘 8 人份先在台灣買好帶去。",
+      rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘或輕便雨衣，8 人份先在台灣買好帶去。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
       plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。"
     };
-    let bodyHtml = "";
-    if (tabId === "rain") {
-      const alt = (special.sections || []).find((section) => section.heading.includes("替代"));
-      bodyHtml = alt ? foldable("各日雨天替代方案", bodyList(alt.body)) : "";
-    } else {
-      bodyHtml = (special.sections || []).map((section) => `
+    const bodyHtml = (special.sections || []).map((section) => `
         <h4 class="ext-subheading">${escapeHtml(section.heading)}</h4>${bodyList(section.body)}`).join("");
-    }
     return `<article class="ext-panel"><h3>${escapeHtml(special.title || "")}</h3>
       ${quickBrief(briefs[tabId] || "")}${bodyHtml}
     </article>`;
