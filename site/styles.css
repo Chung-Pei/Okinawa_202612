@@ -110,6 +110,7 @@ button:disabled { cursor: wait; opacity: 0.62; transform: none !important; }
 .ui-icon { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
 .brand strong { color: var(--navy); font-size: 1.05rem; letter-spacing: 0.02em; }
 .brand small { color: var(--muted); font-size: 0.85rem; letter-spacing: 0.12em; }
+.brand-mark.brand-mark-img { object-fit: cover; padding: 0; background: none; border-radius: 50%; }
 .brand-mark {
   display: grid;
   place-items: center;
@@ -326,6 +327,9 @@ h1 em { color: var(--teal); font-style: normal; }
 .timeline-body { padding: 0.85rem 1rem 0.9rem; background: var(--panel); border: 1px solid var(--line-subtle); border-radius: var(--radius-md); box-shadow: var(--shadow); }
 .timeline-title { margin-bottom: 0.22rem; color: var(--navy); font-weight: 700; }
 .timeline-detail { margin: 0; color: var(--muted); font-size: 0.98rem; }
+.timeline-figure { margin: 0.6rem 0 0.2rem; }
+.timeline-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line-subtle); border-radius: var(--radius-sm); }
+.timeline-figure figcaption { margin-top: 0.35rem; color: var(--muted); font-size: 0.85rem; }
 .timeline-tag { display: inline-flex; margin-top: 0.52rem; padding: 0.24rem 0.5rem; color: var(--teal-deep); background: var(--teal-soft); border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 700; }
 .timeline-item.is-conditional .timeline-tag { color: #8a4c0c; background: var(--orange-soft); }
 .timeline-item.is-note .timeline-tag { color: #245274; background: var(--blue-soft); }
@@ -410,6 +414,8 @@ h1 em { color: var(--teal); font-style: normal; }
 .map-stop-time { color: #b9c7c1; font-size: 0.85rem; font-weight: 800; }
 .map-stop-status { color: #8ea49e; font-size: 0.85rem; }
 .map-stop-card.is-approximate .map-stop-status { color: #ffcf80; }
+.map-stop-mapcode { display: inline-block; margin-top: 0.3rem; padding: 0.22rem 0.5rem; color: #79e6d4; background: rgba(121,230,212,0.12); border: 1px solid rgba(121,230,212,0.35); border-radius: var(--radius-sm); font-family: var(--font-number); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em; cursor: pointer; }
+.map-stop-mapcode:hover { color: #15201d; background: #79e6d4; }
 .map-stop-link { display: grid; place-items: center; width: 44px; height: 44px; color: #bfeee4; background: rgba(121,230,212,0.1); border-radius: 50%; font-size: 1rem; font-weight: 900; text-decoration: none; transition: var(--transition-fast); }
 .map-stop-link:hover { color: #15201d; background: #79e6d4; }
 .map-stop-link .ui-icon { width: 18px; height: 18px; }

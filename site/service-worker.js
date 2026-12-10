@@ -1,4 +1,4 @@
-const CACHE_NAME = "okinawa-leader-pwa-v16-12";
+const CACHE_NAME = "okinawa-leader-pwa-v16-13";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,6 +9,8 @@ const APP_SHELL = [
   "./data/trip-data.js",
   "./data/restaurant-guide.js",
   "./data/guide-extras.js",
+  "./images/ots-pickup-guide.jpg",
+  "./images/naha-tax-refund.jpg",
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-180.png",

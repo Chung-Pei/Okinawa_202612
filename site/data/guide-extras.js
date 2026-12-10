@@ -40,16 +40,11 @@ window.GUIDE_EXTRAS = {
     ],
     drivingDocsAlert: "台灣旅客無法使用 IDP。2 台車若安排 2 位駕駛，每人都要完整一套文件。",
     checklist: [
-      { when: "出發前一個月", item: "JUNGLIA 門票", note: "官網事先網購（每日限量）；大人 ¥6,930／小孩 ¥4,950／3歲以下免費", warn: true },
       { when: "出發前一個月", item: "樂桃託運行李加購", note: "Minimum 不含託運；官網／App 先買約 ¥3,600／件，機場約 ¥5,000／件；手提 2 件合計 ≤7kg", warn: true },
       { when: "出發前一個月", item: "OTS 預約加註", note: "加註 ETC卡＋兒童安全座椅（6 歲以下依法須乘坐）", warn: true },
       { when: "出發前兩週", item: "兩位駕駛的駕照日文譯本", note: "各自申請，建議出發前至少 2 週辦理；台灣國際駕照不適用", warn: true },
-      { when: "出發前兩週", item: "沖縄料理と島どうふ TO-PU", note: "訂位政策未查證，先電話確認（Day2 晚餐）；確認湯頭無鰹だし；僅收現金" },
-      { when: "出發前兩週", item: "L LOTA／Day3 晚餐三家", note: "能先訂位的先訂，降低撲空風險" },
-      { when: "出發前兩週", item: "THE CALIF KITCHEN OKINAWA 電話訂位", note: "098-926-1010；Day4 早餐 08:45，6 大 2 小，指定看得到海的室內沙發座（勿露台座）；座位限 90 分鐘", warn: true },
-      { when: "出發前一週", item: "JUNGLIA 12/20 營業時間", note: "10 月底公布確定版；出發前再確認 junglia.jp", warn: true },
       { when: "出發前一週", item: "美國村聖誕點燈期間", note: "11 月底公布後確認；Depot Island 全年有燈飾" },
-      { when: "出發前一週", item: "oHacorté／DMM 臨時休業", note: "官網／SNS 出發前看一眼，確認沒有臨時公休" },
+      { when: "出發前一週", item: "DMM 臨時休業", note: "官網／SNS 出發前看一眼，確認沒有臨時公休" },
       { when: "出發前一天", item: "DMM 水族館票券", note: "持樂享周遊券者（2 位）用第 1 格兌換入場、免另購票；無券者 12/21 晚上先用手機買 12/22 的票，官網前一天購票約 9 折" },
       { when: "出發前（可選）", item: "Day5 iias→機場叫車", note: "3 台一般計程車（3／2／3 人分乘）；現場排班或 APP 叫車" },
       { when: "出發前", item: "OTS 延長租車一天", note: "還車改 Day5 08:00–09:00，需確認加收費用（2 台皆須）", warn: true },
@@ -58,9 +53,8 @@ window.GUIDE_EXTRAS = {
     ],
     budget: [
       { item: "美麗海水族館（Day2，全員）", price: "¥2,180／¥710(小中學生)／6 歲以下免費", note: "全員合計約 ¥13,790（¥2,180×6＋¥710×1＋¥0）" },
-      { item: "Neo Park Okinawa（Day3，去的隊員）", price: "¥1,600／¥800(4歲–小學)／3 歲以下免費", note: "持券 2 位入園＋輕便鐵道由周遊券第 2 格涵蓋；無券者依實際人數計算，輕便鐵道另加 ¥1,000／人" },
-      { item: "名護鳳梨園（Day3 B 隊）", price: "¥1,500／¥800(4–15歲)／3 歲以下免費", note: "持券 2 位由周遊券第 3 格涵蓋；無券者依實際人數計算" },
-      { item: "JUNGLIA（Day3，去的隊員）", price: "¥6,930／¥4,950(4–11歲)／3 歲以下免費", note: "若 6 大＋1 中（9歲）都去約 ¥46,530；請事先網購" },
+      { item: "Neo Park Okinawa（Day3 B 隊 5 人）", price: "¥1,600／¥800(4歲–小學)／3 歲以下免費", note: "持券 2 位入園＋輕便鐵道由周遊券第 2 格涵蓋；無券 2 位成人入園合計 ¥3,200，若搭輕便鐵道再加 ¥2,000；3 歲免費" },
+      { item: "名護鳳梨園（Day3 B 隊 5 人）", price: "¥1,500／¥800(4–15歲)／3 歲以下免費", note: "持券 2 位由周遊券第 3 格涵蓋；無券 2 位成人合計 ¥3,000；3 歲免費" },
       { item: "DMM かりゆし水族館（Day5，去的隊員）", price: "¥2,800／¥2,200(13–17歲)／¥1,700(4–12歲)", note: "持券 2 位由周遊券第 1 格涵蓋；無券者官網前一天購票約 9 折，依實際人數計算" },
       { item: "E58 許田－那霸過路費", price: "現金約 ¥2,550／ETC 約 ¥1,640", note: "ETC 卡每台車每趟可省約 ¥900" }
     ],
@@ -69,11 +63,9 @@ window.GUIDE_EXTRAS = {
   booking: {
     title: "訂位優先清單",
     priority: [
-      "Day2 午餐 L LOTA：務必訂位——TableCheck 線上可訂或電話 0980-51-5031；14:00 抵達距 L.O. 僅 30 分鐘，註明素食＋爭取提早入座。",
-      "Day2 晚餐 TO-PU：訂位政策不明，出發前先電話 050-1039-1527 確認可否訂位；點餐確認湯頭無鰹だし；僅收現金。",
-      "Day3 晚餐三家可訂位：Bollywood Dreams（官網或 098-926-0977；週四公休）、Esparza's Tacos（098-926-1888，Retty 標示可訂位）、Calif Kitchen（098-926-1010，座位限時 90 分）。Day3 B 隊午餐藏壽司名護店：已訂位完成（預約編號 261，12/20 13:00、3 人；到店受付機選「予約あり」報到）。",
-      "Day4 早餐 THE CALIF KITCHEN OKINAWA：指定座位需電話訂位 098-926-1010——6 大 2 小、海景室內沙發座（勿露台座，12 月海風）；座位限 90 分鐘；08:45 入座。",
-      "喜菜ハウス瀬底（Day1／Day2 備案）：營業狀態未能查證；僅在行前電話確認有營業後才列入。",
+      "除藏壽司與 Day4 早餐 Calif Kitchen 外，其餘餐廳皆僅列參考、未預定，現場候位。",
+      "Day3 B 隊午餐藏壽司名護店：已訂位完成共 5 人（預約編號 261，12/20 13:00、3 人；追加編號 262、2 人）；到店受付機選「予約あり」以編號分別報到。",
+      "Day4 早餐 THE CALIF KITCHEN OKINAWA：已訂位完成（Google Maps 連結訂位，12/21 08:30–09:30、6 大 2 小）。",
       "出發前 1–2 週用 Google Maps 實查所有店家的最新評分與營業時間。"
     ]
   },
@@ -83,20 +75,19 @@ window.GUIDE_EXTRAS = {
       { name: "美麗海水族館", info: "通常期 08:30–18:30；至 2027/3/31 無公休日；大人 ¥2,180／高校生 ¥1,440／小中學生 ¥710", link: "oki-churaumi.jp" },
       { name: "黑潮之海給餌解說", info: "每日 9:30、15:00、17:00", link: "churaumi.okinawa" },
       { name: "Neo Park Okinawa", info: "全年無休 9:30–17:30（入園截止 17:00）；大人 ¥1,600／小孩 ¥800；輕便鐵道首班 10:30", link: "neopark.co.jp" },
-      { name: "JUNGLIA", info: "營業時間請依官方行事曆 junglia.jp/calendar（10 月底公布確定版）；大人 ¥6,930／小孩 ¥4,950，建議官網事先網購", link: "junglia.jp/calendar" },
       { name: "Birthday 名護店", info: "10:00–20:00；Pocket Plaza 名護內（字名護 4558-8）；電話 0980-50-9267", link: "" },
-      { name: "藏壽司 沖縄名護店", info: "11:00–23:00；一盤 ¥115 起；停車 254 台；Day3 午餐已訂位（預約編號 261，13:00、3 人）", link: "www.kurasushi.co.jp" },
+      { name: "藏壽司 沖縄名護店", info: "11:00–23:00；一盤 ¥115 起；停車 254 台；Day3 午餐已訂位（261 號 3 人＋262 號 2 人，13:00）", link: "www.kurasushi.co.jp" },
       { name: "名護鳳梨園", info: "10:00–18:00（最後入園 17:30）；大人 ¥1,500／4–15 歲 ¥800／3 歲免費；停車免費（約 200 台）", link: "www.nagopine.com" },
-      { name: "Starbucks 名護 21 世紀之森公園 Akemio Terrace 店", info: "07:30–21:00；名護市宮里 2-2 海の棟 2；電話 0980-43-0762；Day3 15:30 全團會合點", link: "" },
+      { name: "Starbucks 名護 21 世紀之森公園 Akemio Terrace 店", info: "07:30–21:00；名護市宮里 2-2 海の棟 2；電話 0980-43-0762；Day3 B 隊 21 世紀之森公園旁；兩隊不中途會合", link: "" },
       { name: "道の駅許田", info: "08:30–19:00 全年無休", link: "yanbaru-b.co.jp" },
       { name: "萬座毛", info: "11–2月 08:00–19:00；觀覽費 100 日圓", link: "" },
-      { name: "普天間宮", info: "授與所 9:00–17:30；免費停車；宜野湾市普天間 1-27-10（琉球八社）；Day4 僅參拜＋御守", link: "" },
-      { name: "THE CALIF KITCHEN OKINAWA", info: "08:00–22:00（早餐至 11:00）；北谷町美浜 9-21 Depot Island Seaside 3F；Day4 海景早餐，電話 098-926-1010 訂位指定座位", link: "thecalifkitchen.okinawa" },
-      { name: "AEON Rycom", info: "專門店 10:00–22:00", link: "okinawarycom.aeonmall.jp" },
-      { name: "oHacorté 港川本店", info: "11:30–19:00，現為不定休", link: "ohacorte.com" },
+      { name: "THE CALIF KITCHEN OKINAWA", info: "08:00–22:00（早餐至 11:00）；北谷町美浜 9-21 Depot Island Seaside 3F；Day4 海景早餐（已訂位）", link: "thecalifkitchen.okinawa" },
+      { name: "港川外人住宅", info: "浦添市港川；Day4 10:25–11:05 文青路線散步拍照；余白と、甘さ。10:00 開、oHacorté 10:30 開，多數店 11:00 後", link: "" },
+      { name: "A&W 牧港店", info: "06:00–翌 02:00；浦添市牧港 4-9-1；電話 098-876-6081；停車 100 台；Day4 外帶薯條、咖啡", link: "awok.co.jp/shopsearch/makiminato" },
+      { name: "PARCO CITY", info: "10:00–22:00（部分店舖不同）；浦添市西洲 3-1-1；免費停車約 4,000 台；Day4 11:15–14:45 逛街補貨含午餐", link: "parcocity.jp" },
       { name: "iias 沖繩豐崎", info: "店舖 10:00–21:00；與 OTS 臨空豐崎營業所相鄰", link: "toyosaki.iias.jp" },
       { name: "DMM Kariyushi Aquarium", info: "9:00–19:00，位於 iias 內；大人 ¥2,800／中人 ¥2,200／小人 ¥1,700，官網前一天購票約 9 折", link: "kariyushi-aquarium.com" },
-      { name: "波上宮", info: "境內 24hr 免費；授與所約 09:00–16:30；免費停車約 20 格；本次 Day4 下午 16:00 前往", link: "naminouegu.jp" },
+      { name: "波上宮", info: "境內 24hr 免費；授與所約 09:00–16:30；免費停車約 20 格；本次 Day4 15:10–15:40 前往", link: "naminouegu.jp" },
       { name: "Nest Hotel 那覇西", info: "Check-in 15:00／Check-out 11:00；旭橋站步行約 5 分；停車 40 台機械式", link: "nesthotel.co.jp" },
       { name: "HOTEL ANTEROOM NAHA", info: "Check-in 15:00／Check-out 11:00；停車 52 格、1,500円／晚", link: "uds-hotels.com/anteroom/naha" }
     ],
@@ -124,14 +115,14 @@ window.GUIDE_EXTRAS = {
     title: "附錄｜雨天備案",
     sections: [
       { heading: "說明", body: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；以下為各日室內替代方案。" },
-      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 Neo Park／JUNGLIA 多為戶外，下雨照常營業但體驗打折（特定設施依現場公告）；美國村改 Depot Island 室內逛街用餐。\nDay4 早餐與 Rycom 皆室內；普天間宮、波上宮雨大就縮短參拜；港川縮短戶外步行，多留時間在 oHacorté 室內。\nDay5 波上宮雨大就純參拜不逗留；iias、DMM 皆室內不受影響。" },
+      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 A 隊自由行依天氣調整；B 隊 Neo Park 多為戶外，下雨體驗打折（特定設施依現場公告），美國村改 Depot Island 室內逛街用餐。\nDay4 早餐與 PARCO CITY 皆室內；港川、波上宮雨大就縮短戶外步行與參拜，多留時間在 PARCO CITY。\nDay5 iias、DMM 皆室內不受影響。" },
       { heading: "必備裝備", body: "折疊傘或輕便雨衣，8 人份先在台灣買好帶去。" }
     ]
   },
   appendixLingerie: {
     title: "附錄｜日系內衣品牌採購指南",
     sections: [
-      { heading: "品牌與門市", body: "PEACH JOHN｜浦添 PARCO CITY 2F（沖繩唯一門市，需專程前往）\naimerfeel｜那覇メインプレイス 1F／浦添 PARCO CITY 3F（官網可查各店：shop.aimerfeel.jp）\nAMPHI｜沖繩無實體門市，建議官網購買（amphi.jp）\nSalute（Wacoal）｜沖繩無取扱店，建議官網購買\nAMO'S STYLE by Triumph｜那覇メインプレイス 1F／あしびなー outlet（豐崎，Day5 還車後順路約 5 分）" }
+      { heading: "品牌與門市", body: "PEACH JOHN｜浦添 PARCO CITY 2F（沖繩唯一門市，Day4 行程內）\naimerfeel｜那覇メインプレイス 1F／浦添 PARCO CITY 3F（官網可查各店：shop.aimerfeel.jp）\nAMPHI｜沖繩無實體門市，建議官網購買（amphi.jp）\nSalute（Wacoal）｜沖繩無取扱店，建議官網購買\nAMO'S STYLE by Triumph｜那覇メインプレイス 1F／あしびなー outlet（豐崎，Day5 還車後順路約 5 分）" }
     ]
   },
   appendixPlush: {

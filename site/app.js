@@ -13,9 +13,9 @@
   const MAP_STOP_TIMES = {
     day0: { airport: "20:50", "nest-nishi": "抵達後" },
     day1: { ots: "10:20", umikaji: "12:00", gyomu: "13:40", manzamo: "15:10", kyoda: "16:30", ala: "18:00" },
-    day2: { ala: "07:30", churaumi: "08:30", kouri: "14:00", "ala-return": "16:30" },
-    day3: { ala: "08:40", neopark: "09:30", junglia: "10:00", "birthday-nago": "11:40", "kurazushi-nago": "13:00", "pineapple-park": "14:00", "starbucks-akemio": "15:30", "american-village": "17:00", lagent: "20:30" },
-    day4: { lagent: "08:30", "calif-kitchen": "08:45", rycom: "10:00", futenma: "13:20", minatogawa: "14:05", naminoue: "15:30", anteroom: "16:30", kokusai: "18:00" },
+    day2: { ala: "07:30", churaumi: "08:30", llota: "13:40", "kouri-tower": "15:05", "ala-return": "17:30" },
+    day3: { ala: "08:40", neopark: "09:30", "birthday-nago": "11:40", "kurazushi-nago": "13:00", "pineapple-park": "14:00", "starbucks-akemio": "15:20", "american-village": "17:00", lagent: "20:30" },
+    day4: { lagent: "08:30 前", "calif-kitchen": "08:30", "aw-makiminato": "09:55", minatogawa: "10:25", "parco-city": "11:15", naminoue: "15:10", anteroom: "15:50", kokusai: "17:00" },
     day5: { anteroom: "07:30", "ots-return": "08:20", iias: "09:30", airport: "14:50" }
   };
 
@@ -160,6 +160,7 @@
         <div class="timeline-body">
           <div class="timeline-title">${escapeHtml(item.title)}</div>
           ${detailHtml}
+          ${item.image ? `<figure class="timeline-figure"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.caption || item.title)}" loading="lazy" /><figcaption>${escapeHtml(item.image.caption || "")}</figcaption></figure>` : ""}
           <span class="timeline-tag">${escapeHtml(item.tag)}</span>
         </div>
       </article>`;
@@ -419,7 +420,7 @@
             ${option.website ? `<a class="restaurant-link" href="${escapeHtml(option.website)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5m0-5-8 8" /><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>${escapeHtml(option.websiteLabel || "官方網站")}</a>` : ""}
             ${option.phone ? `<a class="restaurant-link" href="tel:${escapeHtml(option.phone)}" aria-label="撥打 ${escapeHtml(option.name)} 電話"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.7 4.5 5.4 5.8a2 2 0 0 0-.9 2.4c1.7 5.3 5.9 9.5 11.2 11.2a2 2 0 0 0 2.4-.9l1.3-2.3-3.6-2.4-1.5 1.5a13.2 13.2 0 0 1-5.7-5.7l1.5-1.5-2.4-3.6Z" /></svg>電話</a>` : ""}
             ${option.instagram ? `<a class="restaurant-link" href="${escapeHtml(option.instagram)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="12" cy="12" r="3.6" /><circle cx="16.6" cy="7.4" r="1.1" /></svg>IG</a>` : ""}
-            <a class="restaurant-link restaurant-link-map" href="${escapeHtml(mapHref)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" /><circle cx="12" cy="10" r="2" /></svg>Google Maps</a>
+            ${option.query ? `<a class="restaurant-link restaurant-link-map" href="${escapeHtml(mapHref)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" /><circle cx="12" cy="10" r="2" /></svg>Google Maps</a>` : ""}
           </div>
         </div>
       </details>
@@ -531,6 +532,7 @@
             ${time ? `<span class="map-stop-time">${escapeHtml(time)}</span>` : ""}
             <strong>${escapeHtml(stop.label)}</strong>
             <span class="map-stop-status">${located ? (approximate ? "OSM 區域錨點" : "已標在地圖") : "無地圖座標"}</span>
+            ${stop.mapcode ? `<button type="button" class="map-stop-mapcode" data-mapcode="${escapeHtml(stop.mapcode)}" aria-label="複製 ${escapeHtml(stop.label)} 的 MAPCODE ${escapeHtml(stop.mapcode)}">MAPCODE ${escapeHtml(stop.mapcode)}</button>` : ""}
           </span>
           <a class="map-stop-link" href="${escapeHtml(googlePlaceUrl(stop))}" target="_blank" rel="noopener" aria-label="在 Google Maps 開啟 ${escapeHtml(stop.label)}"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5m0-5-8 8" /><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg></a>
         </li>
@@ -660,10 +662,11 @@
       const index = Number(card.dataset.mapStopIndex);
       const marker = markers.get(index);
       card.addEventListener("click", (event) => {
-        if (event.target.closest("a")) return;
+        if (event.target.closest("a") || event.target.closest("[data-mapcode]")) return;
         focusMapStop(card.id, marker);
       });
       card.addEventListener("keydown", (event) => {
+        if (event.target.closest("[data-mapcode]")) return;
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
           focusMapStop(card.id, marker);
@@ -978,7 +981,7 @@
     const briefs = {
       rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘 8 人份先在台灣買好帶去。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
-      plush: "全沖繩 10 處夾娃娃機／扭蛋點；國際通、美國村、RYCOM 最集中，詳見下方條列。"
+      plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。"
     };
     let bodyHtml = "";
     if (tabId === "rain") {
@@ -1015,6 +1018,11 @@
   }
 
   document.addEventListener("click", (event) => {
+    const mcButton = event.target.closest("[data-mapcode]");
+    if (mcButton) {
+      copyText(mcButton.dataset.mapcode, `已複製 MAPCODE ${mcButton.dataset.mapcode}，可貼上或照著輸入車用導航。`, "無法複製，請照著數字輸入車用導航。");
+      return;
+    }
     const link = event.target.closest("[data-goto-appendix]");
     if (!link) return;
     const tabButton = document.querySelector(`#appendix-tabs [data-appendix-tab="${link.dataset.gotoAppendix}"]`);
