@@ -176,8 +176,16 @@
     return `<div class="timeline-branches">${branches.map((branch) => `
       <div class="timeline-branch${branch.kind ? ` is-${escapeHtml(branch.kind)}` : ""}">
         <div class="timeline-branch-head"><span class="timeline-branch-label">${escapeHtml(branch.label)}</span>${branch.stay ? `<span class="timeline-branch-stay">${escapeHtml(branch.stay)}</span>` : ""}</div>
-        <p class="timeline-branch-place">${escapeHtml(branch.place)}</p>
+        ${branch.place ? `<p class="timeline-branch-place">${escapeHtml(branch.place)}</p>` : ""}
         ${branch.detail ? `<p class="timeline-branch-detail">${escapeHtml(branch.detail)}</p>` : ""}
+        ${Array.isArray(branch.stops) && branch.stops.length ? `<ol class="timeline-branch-stops">${branch.stops.map((stop) => `
+          <li class="timeline-branch-stop">
+            ${stop.travel ? `<p class="timeline-travel">${escapeHtml(stop.travel)}</p>` : ""}
+            <p class="timeline-branch-place">${escapeHtml(stop.place)}</p>
+            ${stop.detail ? `<p class="timeline-branch-detail">${escapeHtml(stop.detail)}</p>` : ""}
+            ${renderMapcodes(stop.mapcodes)}
+          </li>`).join("")}
+        </ol>` : ""}
         ${renderMapcodes(branch.mapcodes)}
       </div>`).join("")}
     </div>`;

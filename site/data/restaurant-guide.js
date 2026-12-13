@@ -406,7 +406,7 @@ window.RESTAURANT_GUIDE = {
           time: "08:30–09:30",
           location: "北谷美國村（Depot Island Seaside 大樓 3F）",
           fit: "海景早餐",
-          strategy: "THE CALIF KITCHEN OKINAWA 海景早餐；已訂位（Google Maps 連結訂位）。",
+          strategy: "兩隊同場：THE CALIF KITCHEN OKINAWA 海景早餐；全員同一筆訂位（Google Maps 連結訂位）。",
           options: [
             {
               rank: "①首選",
@@ -426,7 +426,7 @@ window.RESTAURANT_GUIDE = {
         },
         {
           id: "day4-snack",
-          label: "外帶",
+          label: "B 隊外帶",
           time: "09:55–10:15",
           location: "A&W 牧港店",
           fit: "早餐後先短停，再去港川",
@@ -450,7 +450,7 @@ window.RESTAURANT_GUIDE = {
         },
         {
           id: "day4-lunch",
-          label: "午餐",
+          label: "B 隊午餐",
           time: "11:15–14:45 逛街時段內",
           location: "PARCO CITY 館內",
           fit: "逛街補貨含午餐",
@@ -477,7 +477,7 @@ window.RESTAURANT_GUIDE = {
               address: "浦添市西洲3-1-1 PARCO CITY 3F",
               hours: "11:00–22:00（L.O. 21:00）",
               highlights: ["80 席", "兒童菜單", "嬰兒車可入店"],
-              detail: "8 人與幼兒較好安排的披薩、義大利麵備案。",
+              detail: "B 隊與幼兒較好安排的披薩、義大利麵備案。",
               caution: "先問能否無肉、無魚介與高湯；避五辛另確認蒜和洋蔥。未預定。",
               website: "https://www.parcocity.jp/floorguide/detail/?scd=000072",
               query: "ピッツェリア マリノ PARCO CITY"

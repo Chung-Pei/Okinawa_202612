@@ -388,6 +388,10 @@ h1 em { color: var(--teal); font-style: normal; }
 .timeline-branch-stay { color: var(--muted); font-size: 0.88rem; font-weight: 700; }
 .timeline-branch-place { margin: 0.4rem 0 0; color: var(--navy); font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
 .timeline-branch-detail { margin: 0.1rem 0 0; color: var(--muted); font-size: 0.94rem; overflow-wrap: anywhere; }
+.timeline-branch-stops { display: grid; gap: 0.7rem; margin: 0.6rem 0 0; padding: 0; list-style: none; }
+.timeline-branch-stop { min-width: 0; padding-top: 0.7rem; border-top: 1px solid var(--line-subtle); }
+.timeline-branch-stop:first-child { padding-top: 0; border-top: 0; }
+.timeline-branch-stop .timeline-branch-place { margin-top: 0; }
 
 .lodging-card { display: grid; gap: 0.65rem; margin-top: 1rem; }
 .lodging-name { margin: 0; color: var(--navy); font-size: 1.08rem; font-weight: 700; }

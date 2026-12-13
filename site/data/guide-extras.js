@@ -58,7 +58,7 @@ window.GUIDE_EXTRAS = {
       { item: "DMM かりゆし水族館（Day5，去的隊員）", price: "¥3,500／¥2,900(13–17歲)／¥2,400(4–12歲)，12/22 Peak 級別", note: "持券 2 位由周遊券第 1 格涵蓋；無券者官網前一天購票約 9 折，依實際人數計算" },
       { item: "E58 許田－那霸過路費", price: "現金約 ¥2,550／ETC 約 ¥1,640", note: "ETC 卡每台車每趟可省約 ¥900" }
     ],
-    budgetNote: "試算基準：6 大人＋1 位 9 歲＋1 位 3 歲。Day3、Day5 為分組行程，僅實際前往者付費。"
+    budgetNote: "試算基準：6 大人＋1 位 9 歲＋1 位 3 歲。Day3、Day4、Day5 為分組行程，僅實際前往者付費。"
   },
   booking: {
     title: "訂位優先清單",
@@ -82,12 +82,12 @@ window.GUIDE_EXTRAS = {
       { name: "道の駅許田", info: "通常 08:30–19:00；美麗海優惠票成人 ¥2,000、僅現金", link: "yanbaru-b.co.jp" },
       { name: "萬座毛", info: "設施 08:00–19:00、觀覽區至日落；觀覽費 ¥100，學齡前免費", link: "" },
       { name: "THE CALIF KITCHEN OKINAWA", info: "08:00–22:00（早餐至 11:00）；北谷町美浜 9-21 Depot Island Seaside 3F；Day4 海景早餐（已訂位）", link: "thecalifkitchen.okinawa" },
-      { name: "港川外人住宅", info: "浦添市港川；Day4 10:25–11:05 文青路線散步拍照；余白と、甘さ。10:00 開、oHacorté 10:30 開，多數店 11:00 後", link: "" },
+      { name: "港川外人住宅", info: "浦添市港川；Day4 B 隊 10:25–11:05 文青路線散步拍照；余白と、甘さ。10:00 開、oHacorté 10:30 開，多數店 11:00 後", link: "" },
       { name: "A&W 牧港店", info: "06:00–翌 02:00；浦添市牧港 4-9-1；電話 098-876-6081；停車 100 台；Day4 外帶薯條、咖啡", link: "awok.co.jp/shopsearch/makiminato" },
-      { name: "PARCO CITY", info: "10:00–22:00（部分店舖不同）；浦添市西洲 3-1-1；免費停車約 4,000 台；Day4 11:15–14:45 逛街補貨含午餐", link: "parcocity.jp" },
+      { name: "PARCO CITY", info: "10:00–22:00（部分店舖不同）；浦添市西洲 3-1-1；免費停車約 4,000 台；Day4 B 隊 11:15–14:45 逛街補貨含午餐（A 隊雨天行程亦經此）", link: "parcocity.jp" },
       { name: "iias 沖繩豐崎", info: "店舖 10:00–21:00；與 OTS 臨空豐崎營業所相鄰", link: "toyosaki.iias.jp" },
       { name: "DMM Kariyushi Aquarium", info: "9:00–19:00，位於 iias 內；12/22 Peak：大人 ¥3,500／中人 ¥2,900／小人 ¥2,400，官網前一天購票約 9 折", link: "kariyushi-aquarium.com" },
-      { name: "波上宮", info: "境內 24hr 免費；授與所約 09:00–16:30；免費停車約 20 格；本次 Day4 15:10–15:40 前往", link: "naminouegu.jp" },
+      { name: "波上宮", info: "境內 24hr 免費；授與所約 09:00–16:30；免費停車約 20 格；本次 Day4 B 隊 15:10–15:40 前往（A 隊雨天行程亦經此）", link: "naminouegu.jp" },
       { name: "Nest Hotel 那覇西", info: "Check-in 15:00／Check-out 11:00；旭橋站步行約 5 分；停車 40 台機械式", link: "nesthotel.co.jp" },
       { name: "HOTEL ANTEROOM NAHA", info: "Check-in 15:00／Check-out 11:00；停車 52 格、1,500円／晚", link: "uds-hotels.com/anteroom/naha" }
     ],
@@ -115,7 +115,7 @@ window.GUIDE_EXTRAS = {
     title: "附錄｜雨天備案",
     sections: [
       { heading: "說明", body: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；以下為各日室內替代方案。" },
-      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 A 隊 16:20–17:00 晴雨二選一：晴天 Panza Okinawa Zipline PANZA沖縄（滑索＋燈塔），雨天鐘乳洞 CAVE OKINAWA；B 隊 Neo Park 多為戶外，持續下雨改御菓子御殿名護店（賣場免門票，資料館大人 ¥500），美國村改 Depot Island 室內逛街用餐。\nDay4 早餐與 PARCO CITY 皆室內；港川、波上宮雨大就縮短戶外步行與參拜，多留時間在 PARCO CITY。\nDay5 iias、DMM 皆室內不受影響。" },
+      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 A 隊 16:20–17:00 晴雨二選一：晴天 Panza Okinawa Zipline PANZA沖縄（滑索＋燈塔），雨天鐘乳洞 CAVE OKINAWA；B 隊 Neo Park 多為戶外，持續下雨改御菓子御殿名護店（賣場免門票，資料館大人 ¥500），美國村改 Depot Island 室內逛街用餐。\nDay4 A 隊晴雨二選一：沒下雨港川外人住宅、達摩寺、首里城、琉球識名院；有下雨漫畫倉庫浦添店、PARCO CITY、波上宮，皆 16:00 結束。B 隊早餐與 PARCO CITY 皆室內；港川、波上宮雨大就縮短戶外步行與參拜，多留時間在 PARCO CITY。\nDay5 iias、DMM 皆室內不受影響。" },
       { heading: "必備裝備", body: "折疊傘或輕便雨衣，8 人份先在台灣買好帶去。" }
     ]
   },
@@ -144,7 +144,7 @@ window.GUIDE_EXTRAS = {
   appendixGlasses: {
     title: "附錄｜配眼鏡",
     sections: [
-      { heading: "建議", body: "12/21 PARCO CITY 以 OWNDAYS 2F 為主；JINS 3F 只在挑到特別合臉的框且當日可取件時考慮。\nOWNDAYS 較順：日本 1.67／1.74 標準片不加價、轉送適用店、度數保固 1 年。\n門市、取件與轉運細節見 Day4 PARCO CITY「配眼鏡資訊」。" },
+      { heading: "建議", body: "12/21 PARCO CITY 以 OWNDAYS 2F 為主；JINS 3F 只在挑到特別合臉的框且當日可取件時考慮。\nOWNDAYS 較順：日本 1.67／1.74 標準片不加價、轉送適用店、度數保固 1 年。\n門市、取件與轉運細節見 Day4 B 隊 PARCO CITY「配眼鏡資訊」。" },
       { heading: "配鏡與付款前", body: "帶舊眼鏡＋度數單照片；度數複雜以台灣驗光為準，店內確認瞳距。\n鍍膜兩家都可能 1–2.5 年劣化／剝落，加價耐刮不保證不脫；鍍膜壽命約三年，當消耗品看。\nOWNDAYS 鍍膜剝落在保固除外：付款前問清剝落怎麼算、單換鏡片價格、回台灣受理範圍。\n日常粗用才加耐刮 ¥6,000；鐵壁 ¥12,000 通常不必，藍光／防霧依需求，別全加。" },
       { heading: "保養", body: "避開熱水、浴室蒸氣、車內高溫、肥皂／鹼性洗劑、乾擦。" }
     ]

@@ -286,18 +286,39 @@ id: "day4",
 label: "Day 4",
 date: "2026-12-21",
 dateLabel: "12/21 Mon",
-title: "海景早餐、A&W、港川、PARCO CITY、波上宮、國際通",
-intro: "往南移動日：08:30 前退房，美國村海景早餐 → A&W 牧港店 → 港川外人住宅 → PARCO CITY 逛街補貨與午餐 → 波上宮 → 15:50 到 HOTEL ANTEROOM。車留飯店，17:00 前往國際通。",
+title: "兩隊平行行程：海景早餐、晴雨二選一與 PARCO CITY",
+intro: "往南移動日。兩隊先同場海景早餐（全員同一筆訂位）；A 隊 3 人：A&W 牧港店 → 晴雨二選一整段行程（16:00 結束）→ 16:30 前到 HOTEL ANTEROOM。B 隊 5 人：A&W 牧港店 → 港川外人住宅 → PARCO CITY 逛街補貨與午餐 → 波上宮 → 15:50 到 HOTEL ANTEROOM。車留飯店，17:00 兩隊集合前往國際通。",
 mode: "mixed",
 transportLabel: "白天自駕；晚間步行",
 lodgingKey: "anteroom",
 weather: { label: "那霸市區／前島", lat: 26.2255762, lng: 127.6792215},
+scheduleGroups: [
+{ id: "a", label: "A 隊", title: "3 人｜海景早餐・A&W・晴雨二選一", summary: "海景早餐 THE CALIF KITCHEN OKINAWA → A&W 牧港店 → 晴雨二選一（16:00 結束）→ 16:30 前 HOTEL ANTEROOM NAHA"},
+{ id: "b", label: "B 隊", title: "5 人｜海景早餐・港川・PARCO CITY・波上宮", summary: "La'gent 退房 → 海景早餐 → A&W 牧港店 → 港川外人住宅 → PARCO CITY → 波上宮 → HOTEL ANTEROOM NAHA"},
+{ id: "common", label: "共同", title: "17:00 國際通（兩隊）", summary: ""}
+],
 schedule: [
-{ time: "08:30 前", title: "La'gent 退房", detail: "行李上車；停車費一併結清（約 550 円／晚）。", tag: "集合／退房", type: "source"},
-{ time: "08:30-09:30", title: "海景早餐 THE CALIF KITCHEN OKINAWA", detail: "北谷町美浜 9-21，Depot Island Seaside 大樓 3F；08:00–22:00、早餐至 11:00；人均約 ¥1,500。已訂位（Google Maps 連結訂位）：6 大 2 小，08:30 入座；09:30 離開。", tag: "早餐", type: "source"},
-{ time: "09:55-10:15", title: "A&W 牧港店", detail: "浦添市牧港 4-9-1；06:00–翌 02:00，停車 100 台。短停外帶薯條、咖啡。", tag: "外帶", type: "source"},
-{ time: "10:25-11:05", title: "港川外人住宅", detail: "文青路線：外人住宅街區散步拍照。余白と、甘さ。10:00 開；oHacorté 10:30 開，可買燒菓子（水果塔與內用 11:30 起，不等）。多數店 11:00 後才開。", tag: "散步／拍照", type: "source"},
-{ time: "11:15-14:45", title: "PARCO CITY", detail: "サンエー浦添西海岸 PARCO CITY（浦添市西洲 3-1-1）；10:00–22:00，免費停車約 4,000 台。逛街補貨，含午餐。11:15 抵達先分流配眼鏡（OWNDAYS 2F 為主），其他人逛街／看午餐。", tag: "購物／午餐", type: "source", infoPanel: {
+{ group: "a", time: "08:30-09:30", title: "A 隊：海景早餐 THE CALIF KITCHEN OKINAWA", detail: "與 B 隊同場早餐（全員同一筆訂位，訂位細節見 B 隊）；停留 1 小時。", tag: "A 隊／早餐", type: "source", travelBefore: "🚗 08:20 上車・08:30 前抵達", mapcodes: [{ label: "THE CALIF KITCHEN OKINAWA", code: "33 525 412*80"}]},
+{ group: "a", time: "10:00-10:20", title: "A 隊：A&W 牧港店 プレイランド", detail: "外帶薯條、咖啡；停留 20 分鐘。", tag: "A 隊／外帶", type: "source", travelBefore: "🚗 09:30 離開・車程約 30 分", mapcodes: [{ label: "A&W 牧港店 プレイランド", code: "33 342 468*11"}]},
+{ group: "a", time: "10:20-16:00", title: "A 隊：晴雨二選一", detail: "依當時天氣擇一整段行程；皆在 16:00 結束。", tag: "A 隊／晴雨二選一", type: "conditional", travelBefore: "🚗 10:20 離開 A&W 牧港店", branches: [
+{ kind: "sun", label: "沒下雨", stops: [
+{ place: "港川外人住宅 港川ステイツサイドタウン", travel: "🚗 車程約 10 分", mapcodes: [{ label: "港川外人住宅 港川ステイツサイドタウン", code: "33 340 029*04"}]},
+{ place: "達摩寺 西来院 (達磨寺)", travel: "🚗 車程約 25 分", mapcodes: [{ label: "達摩寺 西来院 (達磨寺)", code: "33 161 598*53"}]},
+{ place: "首里城", travel: "🚗 車程約 25 分", mapcodes: [{ label: "首里城", code: "33 161 546*11"}]},
+{ place: "Ryukyu Shikinain 琉球識名院", travel: "🚗 車程約 25 分", mapcodes: [{ label: "Ryukyu Shikinain 琉球識名院", code: "33 131 091*41"}]}
+]},
+{ kind: "rain", label: "有下雨", stops: [
+{ place: "漫畫倉庫 浦添店 マンガ倉庫", travel: "🚗 車程約 10 分", mapcodes: [{ label: "漫畫倉庫 浦添店 マンガ倉庫", code: "33 310 860*57"}]},
+{ place: "PARCO CITY サンエー 浦添西海岸パルコシティ", travel: "🚗 車程約 15 分", mapcodes: [{ label: "PARCO CITY サンエー 浦添西海岸パルコシティ", code: "33 308 868*53"}]},
+{ place: "波上宮 停車場 アップルパーク若狭１丁目第１", travel: "🚗 車程約 20 分", mapcodes: [{ label: "波上宮 停車場 アップルパーク若狭１丁目第１", code: "33 155 688*60"}]}
+]}
+]},
+{ group: "a", time: "16:30 前", title: "A 隊：抵達 HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", detail: "晴雨行程 16:00 結束，16:30 前抵達飯店。", tag: "A 隊／住宿", type: "source", mapcodes: [{ label: "HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", code: "33 186 532*83"}]},
+{ group: "b", time: "08:30 前", title: "B 隊：La'gent 退房", detail: "行李上車；停車費一併結清（約 550 円／晚）。", tag: "集合／退房", type: "source"},
+{ group: "b", time: "08:30-09:30", title: "B 隊：海景早餐 THE CALIF KITCHEN OKINAWA", detail: "北谷町美浜 9-21，Depot Island Seaside 大樓 3F；08:00–22:00、早餐至 11:00；人均約 ¥1,500。已訂位（Google Maps 連結訂位）：6 大 2 小，08:30 入座；09:30 離開。", tag: "早餐", type: "source"},
+{ group: "b", time: "09:55-10:15", title: "B 隊：A&W 牧港店", detail: "浦添市牧港 4-9-1；06:00–翌 02:00，停車 100 台。短停外帶薯條、咖啡。", tag: "外帶", type: "source"},
+{ group: "b", time: "10:25-11:05", title: "B 隊：港川外人住宅", detail: "文青路線：外人住宅街區散步拍照。余白と、甘さ。10:00 開；oHacorté 10:30 開，可買燒菓子（水果塔與內用 11:30 起，不等）。多數店 11:00 後才開。", tag: "散步／拍照", type: "source"},
+{ group: "b", time: "11:15-14:45", title: "B 隊：PARCO CITY", detail: "サンエー浦添西海岸 PARCO CITY（浦添市西洲 3-1-1）；10:00–22:00，免費停車約 4,000 台。逛街補貨，含午餐。11:15 抵達先分流配眼鏡（OWNDAYS 2F 為主），其他人逛街／看午餐。", tag: "購物／午餐", type: "source", infoPanel: {
 buttonLabel: "配眼鏡資訊",
 title: "OWNDAYS 配眼鏡（為主）",
 link: { label: "OWNDAYS PARCO CITY 官網", url: "https://www.owndays.com/jp/ja/shops/726" },
@@ -309,20 +330,21 @@ sections: [
 ],
 note: "備選：JINS 3F，10:00–22:00；只考慮當日親自取件，不預設可寄轉運。"
 }},
-{ time: "15:10-15:40", title: "波上宮", detail: "經典橋上景點拍照、參拜、買御守；境內 24 小時免費開放，授與所約 09:00–16:30，免費停車約 20 格。", tag: "拍照／參拜", type: "source"},
-{ time: "15:50", title: "抵達 HOTEL ANTEROOM NAHA", detail: "16:00 入住；已訂 3 間房。停車 52 格、1,500 円／晚，先到先得；先處理行李再確認車位。", tag: "住宿／停車", type: "source"},
-{ time: "16:00-17:00", title: "入住、整理行李、休息", detail: "車留飯店；Day 5 早上到 OTS 還車。", tag: "休息", type: "source"},
-{ time: "17:00", title: "前往國際通", detail: "好吃、好玩；前島步行至國際通約 15–20 分，今晚不開車。", tag: "步行／逛街", type: "source"},
-{ time: "18:00", title: "晚餐自由吃", detail: "素食者 Tamatebako（純素、★4.7，小店一人經營，不接受訂位，現場候位）；葷食者可選一蘭 那覇国際通り店（牧志 1-2-24 B1F，24 小時，豚骨拉麵、無桌席）。", tag: "晚餐", type: "conditional"},
-{ time: "20:00", title: "繼續逛國際通", detail: "依全家體力與回程交通調整。", tag: "逛街", type: "source"},
-{ time: "21:00", title: "步行回 HOTEL ANTEROOM 休息", detail: "今天不還車；整理 Day 5 07:30 退房與還車文件。回程備案：美榮橋駅步行約 12 分（末班車 23:30），或叫計程車（約 ¥1,000、5 分）。", tag: "住宿", type: "source"}
+{ group: "b", time: "15:10-15:40", title: "B 隊：波上宮", detail: "經典橋上景點拍照、參拜、買御守；境內 24 小時免費開放，授與所約 09:00–16:30，免費停車約 20 格。", tag: "拍照／參拜", type: "source"},
+{ group: "b", time: "15:50", title: "B 隊：抵達 HOTEL ANTEROOM NAHA", detail: "16:00 入住；已訂 3 間房。停車 52 格、1,500 円／晚，先到先得；先處理行李再確認車位。", tag: "住宿／停車", type: "source"},
+{ group: "b", time: "16:00-17:00", title: "B 隊：入住、整理行李、休息", detail: "車留飯店；Day 5 早上到 OTS 還車。", tag: "休息", type: "source"},
+{ group: "common", time: "17:00", title: "兩隊集合前往國際通", detail: "好吃、好玩；前島步行至國際通約 15–20 分，今晚不開車。", tag: "步行／逛街", type: "source"},
+{ group: "common", time: "18:00", title: "晚餐自由吃", detail: "素食者 Tamatebako（純素、★4.7，小店一人經營，不接受訂位，現場候位）；葷食者可選一蘭 那覇国際通り店（牧志 1-2-24 B1F，24 小時，豚骨拉麵、無桌席）。", tag: "晚餐", type: "conditional"},
+{ group: "common", time: "20:00", title: "繼續逛國際通", detail: "依全家體力與回程交通調整。", tag: "逛街", type: "source"},
+{ group: "common", time: "21:00", title: "步行回 HOTEL ANTEROOM 休息", detail: "今天不還車；整理 Day 5 07:30 退房與還車文件。回程備案：美榮橋駅步行約 12 分（末班車 23:30），或叫計程車（約 ¥1,000、5 分）。", tag: "住宿", type: "source"}
 ],
 route: {
-source: "北谷（Calif Kitchen）→ A&W 牧港店 → 港川外人住宅 → PARCO CITY → 波上宮 → HOTEL ANTEROOM；17:00 步行前往國際通，今晚不還車",
+source: "地圖與路段僅 B 隊 5 人：北谷（Calif Kitchen）→ A&W 牧港店 → 港川外人住宅 → PARCO CITY → 波上宮 → HOTEL ANTEROOM；17:00 兩隊集合步行前往國際通，今晚不還車。A 隊時間、車程與 MAPCODE 見 A 隊時間軸。",
+hideTotals: true,
 routeType: "mixed",
 navigationMode: "driving",
 overviewStops: ["lagent", "calif-kitchen", "aw-makiminato", "minatogawa", "parco-city", "naminoue", "anteroom"],
-overviewNavigationLabel: "開啟今日自駕路線",
+overviewNavigationLabel: "開啟 B 隊自駕路線",
 stops: [
 { id: "lagent", label: "La'gent Hotel Chatan", query: "La'gent Hotel Okinawa Chatan", lat: 26.3210666, lng: 127.7552524, mapcode: "33 555 055*16"},
 { id: "calif-kitchen", label: "THE CALIF KITCHEN OKINAWA", query: "The Calif Kitchen Okinawa", lat: 26.3157311, lng: 127.7538160, mapcode: "33 525 445*75"},
