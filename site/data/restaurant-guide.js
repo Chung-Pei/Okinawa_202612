@@ -294,7 +294,7 @@ window.RESTAURANT_GUIDE = {
           time: "12:50–13:55",
           location: "名護市區（The Forest Mall Nago）",
           fit: "A隊名護午餐",
-          strategy: "藏壽司 沖縄名護店（くら寿司），停留 1 小時。",
+          strategy: "藏壽司 沖縄名護店（くら寿司），停留 1 小時；與 B 隊同店會合。",
           options: [
             {
               rank: "①主案",
@@ -316,7 +316,7 @@ window.RESTAURANT_GUIDE = {
           time: "13:00–13:50",
           location: "名護市區（The Forest Mall Nago）",
           fit: "B隊名護午餐",
-          strategy: "藏壽司 沖縄名護店主案（已訂位：261 號 3 人＋262 號 2 人）；備案 AEON 名護。",
+          strategy: "藏壽司 沖縄名護店主案（已訂位：261 號 3 人＋262 號 2 人）；A 隊同店會合。備案 AEON 名護。",
           options: [
             {
               rank: "①主案",
@@ -350,7 +350,7 @@ window.RESTAURANT_GUIDE = {
           time: "18:30",
           location: "美國村（北谷町美浜）",
           fit: "B隊 5 人，美國村內順路",
-          strategy: "B隊 5 人：Bollywood Dreams ＞ Esparza's ＞ The Calif Kitchen；三家僅列參考、未預定。20:30 兩隊在 La'gent 集合。",
+          strategy: "B隊 5 人：Bollywood Dreams ＞ Esparza's ＞ The Calif Kitchen；三家僅列參考、未預定。A 隊 18:20 抵達美國村後與 B 隊會合；20:30 兩隊在 La'gent 集合（最後點名）。",
           options: [
             {
               rank: "①首選",

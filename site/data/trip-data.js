@@ -218,7 +218,7 @@ label: "Day 3",
 date: "2026-12-20",
 dateLabel: "12/20 Sun",
 title: "兩隊平行行程：名護與美國村",
-intro: "A 隊 3 人：飯店慢活 → 漫畫倉庫名護店 → 藏壽司沖縄名護店 → 永旺名護店＋MEGA 唐吉訶德名護店 → 晴雨二選一 → La'gent → 美國村。B 隊 5 人：Neo Park → Birthday → 藏壽司沖縄名護店 → 名護鳳梨園 → 21 世紀之森公園 → 美國村。兩隊 20:30 在 La'gent 集合（3 間房、8 位，現場支付）。",
+intro: "A 隊 3 人：飯店慢活 → 漫畫倉庫名護店 → 藏壽司沖縄名護店 → 永旺名護店＋MEGA 唐吉訶德名護店 → 晴雨二選一 → La'gent → 美國村。B 隊 5 人：Neo Park → Birthday → 藏壽司沖縄名護店 → 名護鳳梨園 → 21 世紀之森公園 → 美國村。兩隊中午在藏壽司同店會合，A 隊 18:20 抵達美國村後與 B 隊會合；20:30 在 La'gent 集合（最後點名；3 間房、8 位，現場支付）。",
 mode: "driving",
 lodgingKey: "lagent",
 weather: { label: "北谷町（住宿基地）", lat: 26.3210666, lng: 127.7552524},
@@ -231,21 +231,21 @@ schedule: [
 { group: "a", time: "07:30-08:30", title: "A 隊：飯店早餐", detail: "阿拉馬海納度假村 アラマハイナ コンドホテル。", tag: "A 隊／早餐", type: "source"},
 { group: "a", time: "09:00-10:30", title: "A 隊：飯店 Spa＋Sky Lounge", detail: "在飯店內。", tag: "A 隊", type: "source"},
 { group: "a", time: "11:40-12:40", title: "A 隊：漫畫倉庫 マンガ倉庫 名護店", detail: "停留 1 小時。", tag: "A 隊", type: "source", travelBefore: "🚗 11:00 上車・車程約 40 分", mapcodes: [{ label: "漫畫倉庫 マンガ倉庫 名護店", code: "206 686 470*00"}]},
-{ group: "a", time: "12:50-13:55", title: "A 隊：藏壽司 くら寿司 沖縄名護店", detail: "停留 1 小時。", tag: "A 隊／午餐", type: "source", travelBefore: "🚗 12:40 離開・車程約 10 分", mapcodes: [{ label: "藏壽司 くら寿司 沖縄名護店", code: "206 688 504*54"}]},
+{ group: "a", time: "12:50-13:55", title: "A 隊：藏壽司 くら寿司 沖縄名護店", detail: "停留 1 小時；與 B 隊同店會合。", tag: "A 隊／午餐", type: "source", travelBefore: "🚗 12:40 離開・車程約 10 分", mapcodes: [{ label: "藏壽司 くら寿司 沖縄名護店", code: "206 688 504*54"}]},
 { group: "a", time: "14:00-15:30", title: "A 隊：永旺 イオン名護店＋MEGA 唐吉訶德 ドン・キホーテ 名護店", detail: "停留 1 小時 30 分。", tag: "A 隊／購物", type: "source", travelBefore: "🚗 13:55 離開・車程約 5 分", mapcodes: [{ label: "永旺 イオン名護店", code: "206 688 609*01"}, { label: "MEGA 唐吉訶德 ドン・キホーテ 名護店", code: "206 688 366*42"}]},
 { group: "a", time: "16:20-17:00", title: "A 隊：晴雨二選一", detail: "依當時天氣擇一。", tag: "A 隊／晴雨二選一", type: "conditional", travelBefore: "🚗 15:30 離開・車程約 50 分", branches: [
 { kind: "sun", label: "晴天", place: "Panza Okinawa Zipline PANZA沖縄", detail: "滑索＋燈塔", stay: "停留 40 分", mapcodes: [{ label: "Panza Okinawa Zipline PANZA沖縄", code: "206 127 804*05"}]},
 { kind: "rain", label: "雨天", place: "鐘乳洞 CAVE OKINAWA", detail: "", stay: "停留 40 分", mapcodes: [{ label: "鐘乳洞 CAVE OKINAWA", code: "33 892 880*75"}]}
 ]},
 { group: "a", time: "17:40-18:10", title: "A 隊：沖繩北谷柔婕閣酒店與旅舍 ラ・ジェント・ホテル（La'gent）", detail: "停留 30 分。", tag: "A 隊／住宿", type: "source", travelBefore: "🚗 17:00 離開・車程約 40 分", mapcodes: [{ label: "沖繩北谷柔婕閣酒店與旅舍 ラ・ジェント・ホテル（La'gent）", code: "33 555 055*16"}]},
-{ group: "a", time: "18:20", title: "A 隊：美國村 美浜タウンリゾート・アメリカンビレッジ", detail: "逛街＋晚餐。", tag: "A 隊／晚餐", type: "source", travelBefore: "🚶 18:10 離開・走路 8–10 分", mapcodes: [{ label: "美國村 美浜タウンリゾート・アメリカンビレッジ", code: "33 525 381*35"}]},
+{ group: "a", time: "18:20", title: "A 隊：美國村 美浜タウンリゾート・アメリカンビレッジ", detail: "逛街＋晚餐；抵達後與 B 隊會合。", tag: "A 隊／晚餐", type: "source", travelBefore: "🚶 18:10 離開・走路 8–10 分", mapcodes: [{ label: "美國村 美浜タウンリゾート・アメリカンビレッジ", code: "33 525 381*35"}]},
 { group: "b", time: "07:00", title: "早餐、行李放大廳", detail: "B 隊 5 人 → Neo Park → Birthday → 鳳梨園 → 美國村。", tag: "B 隊", type: "source"},
 { group: "b", time: "08:00-08:40", title: "海洋博公園短散步", detail: "戶外開放空間；B 隊配合 09:30 Neo Park 入園。", tag: "彈性", type: "source"},
 { group: "b", time: "08:40", title: "B 隊出發前往 Neo Park", detail: "B 隊 5 人出發前往 Neo Park。", tag: "B 隊", type: "source"},
 { group: "b", time: "09:30-11:30", title: "B 隊：Neo Park", detail: "09:30–17:30（入園截止 17:00）；大人 ¥1,600／小孩 ¥800／3 歲以下免費。B 隊 5 人：持券 2 位入園＋輕便鐵道用樂享周遊券第 2 格兌換；無券 2 位成人另購票，3 歲免費。輕便鐵道（聖誕馴鹿列車至 12/27）首班官方頁面不一，入園時看當日時刻表、排前段先搭；11:30 目標離園、11:45 為上限，延誤由 Birthday 縮短吸收（最低約 40 分鐘）。", tag: "B 隊", type: "source"},
 { group: "b", time: "雨備", title: "B 隊雨備：御菓子御殿 名護店（Neo Park 替代）", detail: "持續下雨時改這裡：名護市中山 1024-1，9:00–18:00 年中無休。賣場與甜點內用區免門票；沖繩歷史民俗資料館大人 ¥500／4 歲以上 ¥300（10:00–18:00）；DINO 恐龍 PARK 戶外，大人 ¥1,000／4–15 歲 ¥600，下雨跳過。官網 okashigoten.co.jp/nago-shop。藏壽司 13:00 訂位不動。", tag: "雨天備案", type: "note"},
 { group: "b", time: "11:40-12:45", title: "B 隊：Birthday 名護店", detail: "しまむら集團童裝店（Pocket Plaza 名護內）；10:00–20:00；電話 0980-50-9267。Neo Park 車程約 5 分鐘；時間被壓縮時最低保留約 40 分鐘。", tag: "B 隊", type: "source"},
-{ group: "b", time: "13:00-13:50", title: "B 隊午餐：藏壽司 沖縄名護店", detail: "The Forest Mall Nago；11:00–23:00；一盤 ¥115 起；停車 254 台。已訂位共 5 人：預約編號 261（3 人）＋262（追加 2 人），入場時段皆 13:00–13:10；到店在受付機選「予約あり」以編號分別報到（兩筆為分開桌席）。備案：AEON 名護。", tag: "B 隊", type: "conditional"},
+{ group: "b", time: "13:00-13:50", title: "B 隊午餐：藏壽司 沖縄名護店", detail: "The Forest Mall Nago；11:00–23:00；一盤 ¥115 起；停車 254 台。已訂位共 5 人：預約編號 261（3 人）＋262（追加 2 人），入場時段皆 13:00–13:10；到店在受付機選「予約あり」以編號分別報到（兩筆為分開桌席）。A 隊同店會合。備案：AEON 名護。", tag: "B 隊", type: "conditional"},
 { group: "b", time: "14:00-15:00", title: "B 隊：名護鳳梨園", detail: "B 隊 5 人：持券 2 位用樂享周遊券第 3 格兌換入園（鳳梨號含在入園內），無券 2 位成人另購票，3 歲免費；10:00–18:00（最後入園 17:30）；大人 ¥1,500／4–15 歲 ¥800／3 歲免費；停車免費（約 200 台）。鳳梨車＋園區散步＋賣店；前面延誤時可 14:50 提前離開（先壓鳳梨園，13:00 午餐與 15:50 離開公園不動）。", tag: "B 隊", type: "source"},
 { group: "b", time: "15:10", title: "B 隊出發前往 21 世紀之森公園", detail: "鳳梨園 → 公園車程約 10 分鐘，約 15:20 抵達星巴克喝咖啡休息。", tag: "B 隊", type: "source"},
 { group: "b", time: "15:20", title: "B 隊：星巴克咖啡（21 世紀之森公園 Akemio Terrace 店）", detail: "名護市宮里 2-2 海の棟 2；07:30–21:00；0980-43-0762。室內喝咖啡休息，不玩遊樂器具；15:50 出發往美國村。", tag: "休息", type: "source"},
@@ -253,7 +253,7 @@ schedule: [
 { group: "b", time: "17:00", title: "B 隊：美國村 American Village 逛街", detail: "依現場人流與停車狀況調整。", tag: "景點", type: "source"},
 { group: "b", time: "17:30", title: "B 隊：海邊日落＋12 月聖誕點燈", detail: "美國村點燈 2026/11/20–2027/03/15，每日 17:00–24:00。北谷每週六 20:00 花火，Day3（週日）看不到。", tag: "景點", type: "source"},
 { group: "b", time: "18:30", title: "B 隊：美國村晚餐＋自由逛街", detail: "Bollywood Dreams 首選（僅列參考、未預定）；Esparza's、The Calif Kitchen 備援。", tag: "晚餐", type: "conditional"},
-{ group: "common", time: "20:30", title: "兩隊在 La'gent Hotel Okinawa Chatan 集合", detail: "兩隊晚間行程後在飯店集合；已訂 3 間房、8 位，現場支付。", tag: "集合／住宿", type: "source"}
+{ group: "common", time: "20:30", title: "兩隊在 La'gent Hotel Okinawa Chatan 集合", detail: "兩隊晚間行程後在飯店集合（最後點名）；已訂 3 間房、8 位，現場支付。", tag: "集合／住宿", type: "source"}
 ],
 route: {
 source: "地圖與路段僅 B 隊 5 人：本部 → Neo Park → Birthday → 藏壽司 → 鳳梨園 → 21 世紀之森公園 → 美國村 → La'gent。A 隊時間、車程與 MAPCODE 見 A 隊時間軸。兩隊 20:30 在 La'gent 集合。",
@@ -287,7 +287,7 @@ label: "Day 4",
 date: "2026-12-21",
 dateLabel: "12/21 Mon",
 title: "兩隊平行行程：海景早餐、晴雨二選一與 PARCO CITY",
-intro: "往南移動日。兩隊先同場海景早餐（全員同一筆訂位）；A 隊 3 人：A&W 牧港店 → 晴雨二選一整段行程（16:00 結束）→ 16:30 前到 HOTEL ANTEROOM。B 隊 5 人：A&W 牧港店 → 港川外人住宅 → PARCO CITY 逛街補貨與午餐 → 波上宮 → 15:50 到 HOTEL ANTEROOM。車留飯店，17:00 兩隊集合前往國際通。",
+intro: "往南移動日。兩隊先同場海景早餐（全員同一筆訂位）；A 隊 3 人：A&W 牧港店 → 晴雨二選一整段行程（16:00 結束）→ 16:30 前到 HOTEL ANTEROOM。B 隊 5 人：A&W 牧港店 → 港川外人住宅 → PARCO CITY 逛街補貨與午餐 → 波上宮 → 15:50 到 HOTEL ANTEROOM。A 隊沒下雨時在港川與 B 隊同區會合，達摩寺＋首里城 A 隊離家出走，行程走完後直接回飯店、17:00 飯店會合。車留飯店，17:00 兩隊集合前往國際通。",
 mode: "mixed",
 transportLabel: "白天自駕；晚間步行",
 lodgingKey: "anteroom",
@@ -302,9 +302,9 @@ schedule: [
 { group: "a", time: "10:00-10:20", title: "A 隊：A&W 牧港店 プレイランド", detail: "外帶薯條、咖啡；停留 20 分鐘。", tag: "A 隊／外帶", type: "source", travelBefore: "🚗 09:30 離開・車程約 30 分", mapcodes: [{ label: "A&W 牧港店 プレイランド", code: "33 342 468*11"}]},
 { group: "a", time: "10:20-16:00", title: "A 隊：晴雨二選一", detail: "依當時天氣擇一整段行程；皆在 16:00 結束。", tag: "A 隊／晴雨二選一", type: "conditional", travelBefore: "🚗 10:20 離開 A&W 牧港店", branches: [
 { kind: "sun", label: "沒下雨", stops: [
-{ place: "港川外人住宅 港川ステイツサイドタウン", travel: "🚗 車程約 10 分", mapcodes: [{ label: "港川外人住宅 港川ステイツサイドタウン", code: "33 340 029*04"}]},
-{ place: "達摩寺 西来院 (達磨寺)", travel: "🚗 車程約 25 分", mapcodes: [{ label: "達摩寺 西来院 (達磨寺)", code: "33 161 598*53"}]},
-{ place: "首里城", travel: "🚗 車程約 25 分", mapcodes: [{ label: "首里城", code: "33 161 546*11"}]},
+{ place: "港川外人住宅 港川ステイツサイドタウン", detail: "與 B 隊同區會合", travel: "🚗 車程約 10 分", mapcodes: [{ label: "港川外人住宅 港川ステイツサイドタウン", code: "33 340 029*04"}]},
+{ place: "達摩寺 西来院 (達磨寺)", detail: "A 隊離家出走", travel: "🚗 車程約 25 分", mapcodes: [{ label: "達摩寺 西来院 (達磨寺)", code: "33 161 598*53"}]},
+{ place: "首里城", detail: "A 隊離家出走", travel: "🚗 車程約 25 分", mapcodes: [{ label: "首里城", code: "33 161 546*11"}]},
 { place: "Ryukyu Shikinain 琉球識名院", travel: "🚗 車程約 25 分", mapcodes: [{ label: "Ryukyu Shikinain 琉球識名院", code: "33 131 091*41"}]}
 ]},
 { kind: "rain", label: "有下雨", stops: [
@@ -313,7 +313,7 @@ schedule: [
 { place: "波上宮 停車場 アップルパーク若狭１丁目第１", travel: "🚗 車程約 20 分", mapcodes: [{ label: "波上宮 停車場 アップルパーク若狭１丁目第１", code: "33 155 688*60"}]}
 ]}
 ]},
-{ group: "a", time: "16:30 前", title: "A 隊：抵達 HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", detail: "晴雨行程 16:00 結束，16:30 前抵達飯店。", tag: "A 隊／住宿", type: "source", mapcodes: [{ label: "HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", code: "33 186 532*83"}]},
+{ group: "a", time: "16:30 前", title: "A 隊：抵達 HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", detail: "晴雨行程 16:00 結束，16:30 前抵達飯店。沒下雨時中途不接回 PARCO CITY／波上宮，行程走完後直接回飯店，17:00 飯店會合（接 17:00 共同段前往國際通）。", tag: "A 隊／住宿", type: "source", mapcodes: [{ label: "HOTEL ANTEROOM NAHA ホテル アンテルーム 那覇", code: "33 186 532*83"}]},
 { group: "b", time: "08:30 前", title: "B 隊：La'gent 退房", detail: "行李上車；停車費一併結清（約 550 円／晚）。", tag: "集合／退房", type: "source"},
 { group: "b", time: "08:30-09:30", title: "B 隊：海景早餐 THE CALIF KITCHEN OKINAWA", detail: "北谷町美浜 9-21，Depot Island Seaside 大樓 3F；08:00–22:00、早餐至 11:00；人均約 ¥1,500。已訂位（Google Maps 連結訂位）：6 大 2 小，08:30 入座；09:30 離開。", tag: "早餐", type: "source"},
 { group: "b", time: "09:55-10:15", title: "B 隊：A&W 牧港店", detail: "浦添市牧港 4-9-1；06:00–翌 02:00，停車 100 台。短停外帶薯條、咖啡。", tag: "外帶", type: "source"},
