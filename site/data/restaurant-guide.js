@@ -289,6 +289,28 @@ window.RESTAURANT_GUIDE = {
     day3: {
       meals: [
         {
+          id: "day3-a-lunch",
+          label: "A隊午餐",
+          time: "12:50–13:55",
+          location: "名護市區（The Forest Mall Nago）",
+          fit: "A隊名護午餐",
+          strategy: "藏壽司 沖縄名護店（くら寿司），停留 1 小時。",
+          options: [
+            {
+              rank: "①主案",
+              name: "藏壽司 沖縄名護店（くら寿司）",
+              rating: "",
+              dietary: "迴轉壽司",
+              address: "名護市字名護4513（The Forest Mall Nago）",
+              hours: "11:00–23:00",
+              highlights: ["一盤 ¥115 起", "停車 254 台", "199 席"],
+              detail: "A 隊午餐；電話 0980-43-5207。",
+              caution: "",
+              query: "くら寿司 沖縄名護店"
+            }
+          ]
+        },
+        {
           id: "day3-b-lunch",
           label: "B隊午餐",
           time: "13:00–13:50",
@@ -319,28 +341,6 @@ window.RESTAURANT_GUIDE = {
               detail: "藏壽司無法入座時的備案。",
               caution: "",
               query: "イオン名護店 沖縄県名護市"
-            }
-          ]
-        },
-        {
-          id: "day3-a-lunch",
-          label: "A隊午餐",
-          time: "自由行，自行安排",
-          location: "依自由行地點",
-          fit: "A隊 3 人自由行",
-          strategy: "A隊自由行，午餐自行安排，不與 B 隊中途會合。",
-          options: [
-            {
-              rank: "主方案",
-              name: "自由行午餐",
-              rating: "—",
-              dietary: "自行安排",
-              address: "依自由行地點",
-              hours: "自行安排",
-              highlights: ["自由行", "時間自行安排"],
-              detail: "A隊 3 人自由行，午餐時間與店家自行決定。",
-              caution: "",
-              query: ""
             }
           ]
         },

@@ -63,7 +63,7 @@ window.GUIDE_EXTRAS = {
   booking: {
     title: "訂位優先清單",
     priority: [
-      "除藏壽司與 Day4 早餐 Calif Kitchen 外，其餘餐廳皆僅列參考、未預定，現場候位（もとぶ美ら海店涮涮鍋為完全予約制，未預約不可到店）。",
+      "已確認訂位：Day3 B 隊藏壽司名護店、Day4 早餐 THE CALIF KITCHEN OKINAWA。餐廳指南中標示為參考者未預定，現場候位（もとぶ美ら海店涮涮鍋為完全予約制，未預約不可到店）。",
       "Day3 B 隊午餐藏壽司名護店：已訂位完成共 5 人（預約編號 261，12/20 13:00、3 人；追加編號 262、2 人）；到店受付機選「予約あり」以編號分別報到。",
       "Day4 早餐 THE CALIF KITCHEN OKINAWA：已訂位完成（Google Maps 連結訂位，12/21 08:30–09:30、6 大 2 小）。",
       "出發前 1–2 週用 Google Maps 實查所有店家的最新評分與營業時間。"
@@ -76,9 +76,9 @@ window.GUIDE_EXTRAS = {
       { name: "黑潮之海給餌解說", info: "每日 9:30、15:00、17:00", link: "churaumi.okinawa" },
       { name: "Neo Park Okinawa", info: "全年無休 9:30–17:30（入園截止 17:00）；大人 ¥1,600／小孩 ¥800；輕便鐵道首班入園時看當日時刻表（聖誕列車至 12/27）", link: "neopark.co.jp" },
       { name: "Birthday 名護店", info: "10:00–20:00；Pocket Plaza 名護內（字名護 4558-8）；電話 0980-50-9267", link: "" },
-      { name: "藏壽司 沖縄名護店", info: "11:00–23:00；一盤 ¥115 起；停車 254 台；Day3 午餐已訂位（261 號 3 人＋262 號 2 人，13:00）", link: "www.kurasushi.co.jp" },
+      { name: "藏壽司 沖縄名護店", info: "11:00–23:00；一盤 ¥115 起；停車 254 台；Day3 B 隊 13:00 已訂位（261 號 3 人＋262 號 2 人）", link: "www.kurasushi.co.jp" },
       { name: "名護鳳梨園", info: "10:00–18:00（最後入園 17:30）；大人 ¥1,500／4–15 歲 ¥800／3 歲免費；停車免費（約 200 台）", link: "www.nagopine.com" },
-      { name: "Starbucks 名護 21 世紀之森公園 Akemio Terrace 店", info: "07:30–21:00；名護市宮里 2-2 海の棟 2；電話 0980-43-0762；Day3 B 隊 15:20 咖啡休息；兩隊不中途會合", link: "" },
+      { name: "Starbucks 名護 21 世紀之森公園 Akemio Terrace 店", info: "07:30–21:00；名護市宮里 2-2 海の棟 2；電話 0980-43-0762；Day3 B 隊 15:20 咖啡休息", link: "" },
       { name: "道の駅許田", info: "通常 08:30–19:00；美麗海優惠票成人 ¥2,000、僅現金", link: "yanbaru-b.co.jp" },
       { name: "萬座毛", info: "設施 08:00–19:00、觀覽區至日落；觀覽費 ¥100，學齡前免費", link: "" },
       { name: "THE CALIF KITCHEN OKINAWA", info: "08:00–22:00（早餐至 11:00）；北谷町美浜 9-21 Depot Island Seaside 3F；Day4 海景早餐（已訂位）", link: "thecalifkitchen.okinawa" },
@@ -115,7 +115,7 @@ window.GUIDE_EXTRAS = {
     title: "附錄｜雨天備案",
     sections: [
       { heading: "說明", body: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；以下為各日室內替代方案。" },
-      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 A 隊自由行依天氣調整；B 隊 Neo Park 多為戶外，持續下雨改御菓子御殿名護店（賣場免門票，資料館大人 ¥500），美國村改 Depot Island 室內逛街用餐。\nDay4 早餐與 PARCO CITY 皆室內；港川、波上宮雨大就縮短戶外步行與參拜，多留時間在 PARCO CITY。\nDay5 iias、DMM 皆室內不受影響。" },
+      { heading: "各日雨天替代方案", body: "Day1 萬座毛 → 沖繩縣立博物館・美術館（那霸市內），或跳過提早北上。\nDay2 水族館本身室內不受影響；古宇利島戶外改古宇利海洋塔（室內展望台），或提早回飯店。\nDay3 A 隊 16:20–17:00 晴雨二選一：晴天 Panza Okinawa Zipline PANZA沖縄（滑索＋燈塔），雨天鐘乳洞 CAVE OKINAWA；B 隊 Neo Park 多為戶外，持續下雨改御菓子御殿名護店（賣場免門票，資料館大人 ¥500），美國村改 Depot Island 室內逛街用餐。\nDay4 早餐與 PARCO CITY 皆室內；港川、波上宮雨大就縮短戶外步行與參拜，多留時間在 PARCO CITY。\nDay5 iias、DMM 皆室內不受影響。" },
       { heading: "必備裝備", body: "折疊傘或輕便雨衣，8 人份先在台灣買好帶去。" }
     ]
   },
@@ -139,6 +139,14 @@ window.GUIDE_EXTRAS = {
       { heading: "第二步｜3F 海關確認（託運前，免稅品全帶身邊）", body: "1. 免稅品全部帶在身邊、不要先託運；同一張收據只要缺一件，整張就不能退。\n2. 想領現金的人：直接到 3F 海關 KIOSK 掃護照做確認（現金機的說明只寫 KIOSK，走這條最穩）。\n3. 不領現金、或 KIOSK 人多時可用 Visit Japan Web 代替：連 Wi-Fi「Customs_WiFi_For_TaxRefund」，密碼 jcustoms；開 VJW →「離境時退稅手續」，核對姓名、護照號碼與免稅款項後按最下方 Confirm。出現綠色完成＝海關確認完成，和 KIOSK 同效（稅關明定的代替方式，那霸是適用機場之一），不用再排 KIOSK。\n4. 如果畫面是紅色／Not Completed：帶著全部免稅品去海關櫃檯接受檢查，檢查通過才算完成。\n5. 每位有免稅購買紀錄的人各自掃自己的護照；確認完成後再去航空公司櫃檯報到、託運行李。" },
       { heading: "第三步｜領現金或 App／線上退", body: "1. 領現金：過安檢、出境審查後，到 2F 候機大廳的 Self Tax Refund 現金機（06:45–21:30），選繁體中文 → 掃護照 → 按確定，機台直接吐出現金。\n2. 現金機僅支援 6 家退稅公司；Global Blue、PIE VAT 都不能在機台領現金。PIE VAT 已在購買當日申請者，海關確認後在 App 提領；Global Blue 掃收據 QR 用線上 My Purchases 加退款方式（店家 QR／email 的 MCC 也可加付款資料）。\n3. 現金機大排長龍就不用硬排（林氏璧建議）：回台灣再線上退即可，手續費還比較少。" },
       { heading: "提醒", body: "海關確認務必在託運行李前完成，免稅品缺件整張收據不能退。B 隊 17:00 抵機場、BR185 20:10 起飛，時間充足；A 隊 14:50 抵機場同樣照此流程。" }
+    ]
+  },
+  appendixGlasses: {
+    title: "附錄｜配眼鏡",
+    sections: [
+      { heading: "建議", body: "12/21 PARCO CITY 以 OWNDAYS 2F 為主；JINS 3F 只在挑到特別合臉的框且當日可取件時考慮。\nOWNDAYS 較順：日本 1.67／1.74 標準片不加價、轉送適用店、度數保固 1 年。\n門市、取件與轉運細節見 Day4 PARCO CITY「配眼鏡資訊」。" },
+      { heading: "配鏡與付款前", body: "帶舊眼鏡＋度數單照片；度數複雜以台灣驗光為準，店內確認瞳距。\n鍍膜兩家都可能 1–2.5 年劣化／剝落，加價耐刮不保證不脫；鍍膜壽命約三年，當消耗品看。\nOWNDAYS 鍍膜剝落在保固除外：付款前問清剝落怎麼算、單換鏡片價格、回台灣受理範圍。\n日常粗用才加耐刮 ¥6,000；鐵壁 ¥12,000 通常不必，藍光／防霧依需求，別全加。" },
+      { heading: "保養", body: "避開熱水、浴室蒸氣、車內高溫、肥皂／鹼性洗劑、乾擦。" }
     ]
   }
 };

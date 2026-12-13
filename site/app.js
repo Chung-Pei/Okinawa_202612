@@ -159,28 +159,84 @@
           ${panel.intro ? `<p class="info-panel-intro">${escapeHtml(panel.intro)}</p>` : ""}
           ${sections}
           ${panel.note ? `<p class="info-panel-note">${escapeHtml(panel.note)}</p>` : ""}
+          ${panel.link?.url ? `<p class="info-panel-link"><a class="contact-chip" href="${escapeHtml(panel.link.url)}" target="_blank" rel="noopener">${escapeHtml(panel.link.label || "官網")}</a></p>` : ""}
         </div>
       </div>`;
   }
 
-  function renderTimeline(day) {
-    $("#timeline").innerHTML = day.schedule.map((item, index) => {
-      const detail = item.detail || "";
-      const detailHtml = `<p class="timeline-detail">${escapeHtml(detail)}</p>`;
-      return `
-      <article class="timeline-item is-${escapeHtml(item.type || "source")}">
+  function renderMapcodes(list) {
+    if (!Array.isArray(list) || !list.length) return "";
+    return `<div class="timeline-mapcodes">${list.map((entry) => `
+      <button type="button" class="timeline-mapcode" data-mapcode="${escapeHtml(entry.code)}" aria-label="複製 ${escapeHtml(entry.label || "")} 的 MAPCODE ${escapeHtml(entry.code)}">${list.length > 1 && entry.label ? `<span class="timeline-mapcode-label">${escapeHtml(entry.label)}</span>` : ""}<span class="timeline-mapcode-prefix">MAPCODE</span><span class="timeline-mapcode-code">${escapeHtml(entry.code)}</span></button>`).join("")}
+    </div>`;
+  }
+
+  function renderTimelineBranches(branches) {
+    if (!Array.isArray(branches) || !branches.length) return "";
+    return `<div class="timeline-branches">${branches.map((branch) => `
+      <div class="timeline-branch${branch.kind ? ` is-${escapeHtml(branch.kind)}` : ""}">
+        <div class="timeline-branch-head"><span class="timeline-branch-label">${escapeHtml(branch.label)}</span>${branch.stay ? `<span class="timeline-branch-stay">${escapeHtml(branch.stay)}</span>` : ""}</div>
+        <p class="timeline-branch-place">${escapeHtml(branch.place)}</p>
+        ${branch.detail ? `<p class="timeline-branch-detail">${escapeHtml(branch.detail)}</p>` : ""}
+        ${renderMapcodes(branch.mapcodes)}
+      </div>`).join("")}
+    </div>`;
+  }
+
+  function renderTimelineItem(day, item, index) {
+    const detail = item.detail || "";
+    return `
+      <article class="timeline-item is-${escapeHtml(item.type || "source")}${item.group ? ` is-group-${escapeHtml(item.group)}` : ""}">
         <div class="timeline-time">${escapeHtml(item.time)}</div>
         <span class="timeline-dot" aria-hidden="true"></span>
-        <div class="timeline-body">
-          <div class="timeline-title">${escapeHtml(item.title)}</div>
-          ${detailHtml}
-          ${item.image ? `<figure class="timeline-figure"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.caption || item.title)}" loading="lazy" /><figcaption>${escapeHtml(item.image.caption || "")}</figcaption></figure>` : ""}
-          ${renderInfoPanel(item.infoPanel, `timeline-info-${day.id}-${index}`)}
-          <span class="timeline-tag">${escapeHtml(item.tag)}</span>
+        <div class="timeline-main">
+          ${item.travelBefore ? `<p class="timeline-travel">${escapeHtml(item.travelBefore)}</p>` : ""}
+          <div class="timeline-body">
+            <div class="timeline-title">${escapeHtml(item.title)}</div>
+            <p class="timeline-detail">${escapeHtml(detail)}</p>
+            ${renderTimelineBranches(item.branches)}
+            ${renderMapcodes(item.mapcodes)}
+            ${item.image ? `<figure class="timeline-figure"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.caption || item.title)}" loading="lazy" /><figcaption>${escapeHtml(item.image.caption || "")}</figcaption></figure>` : ""}
+            ${renderInfoPanel(item.infoPanel, `timeline-info-${day.id}-${index}`)}
+            <span class="timeline-tag">${escapeHtml(item.tag)}</span>
+          </div>
         </div>
       </article>`;
-    }).join("");
-    $("#timeline").querySelectorAll(".timeline-info-button").forEach((button) => {
+  }
+
+  function renderTimeline(day) {
+    const root = $("#timeline");
+    const groups = day.scheduleGroups;
+    if (!Array.isArray(groups) || !groups.length) {
+      root.classList.remove("is-grouped");
+      root.innerHTML = day.schedule.map((item, index) => renderTimelineItem(day, item, index)).join("");
+    } else {
+      root.classList.add("is-grouped");
+      // Keep the original array index so infoPanel ids never collide across groups.
+      const indexed = day.schedule.map((item, index) => ({ item, index }));
+      const jumpLabel = (group) => group.id === "common"
+        ? `${String(group.title).split(" ")[0]} ${group.label}`
+        : `${group.label}・${String(group.title).split("｜")[0].trim()}`;
+      const jumps = `
+      <nav class="timeline-jumps" aria-label="${escapeHtml(day.label)} 分隊跳轉">
+        ${groups.map((group) => `<a class="timeline-jump is-group-${escapeHtml(group.id)}" href="#timeline-${escapeHtml(day.id)}-${escapeHtml(group.id)}">${escapeHtml(jumpLabel(group))}</a>`).join("")}
+      </nav>`;
+      const sections = groups.map((group) => `
+      <section class="timeline-group is-group-${escapeHtml(group.id)}" id="timeline-${escapeHtml(day.id)}-${escapeHtml(group.id)}" aria-labelledby="timeline-${escapeHtml(day.id)}-${escapeHtml(group.id)}-heading">
+        <header class="timeline-group-header">
+          <span class="timeline-group-badge" aria-hidden="true">${escapeHtml(String(group.label).slice(0, 1))}</span>
+          <div class="timeline-group-copy">
+            <h4 id="timeline-${escapeHtml(day.id)}-${escapeHtml(group.id)}-heading">${escapeHtml(group.label)} <span>${escapeHtml(group.title)}</span></h4>
+            ${group.summary ? `<p class="timeline-group-summary">${escapeHtml(group.summary)}</p>` : ""}
+          </div>
+        </header>
+        <div class="timeline-group-items">
+          ${indexed.filter(({ item }) => item.group === group.id).map(({ item, index }) => renderTimelineItem(day, item, index)).join("")}
+        </div>
+      </section>`).join("");
+      root.innerHTML = jumps + sections;
+    }
+    root.querySelectorAll(".timeline-info-button").forEach((button) => {
       button.addEventListener("click", () => {
         const panel = document.getElementById(button.getAttribute("aria-controls"));
         if (!panel) return;
@@ -365,7 +421,10 @@
     $("#route-title").textContent = `${day.label} 路段規劃`;
     $("#route-source").textContent = route ? route.source : "本日無自駕路線資料";
     const totalsEl = $("#route-totals");
-    if (totalsEl) {
+    if (totalsEl && route?.hideTotals) {
+      totalsEl.hidden = true;
+      totalsEl.textContent = "";
+    } else if (totalsEl) {
       const legs = route?.legs || [];
       let kmTotal = 0;
       let minTotal = 0;
@@ -960,7 +1019,8 @@
     { id: "rain", label: "雨天備案" },
     { id: "lingerie", label: "內衣店" },
     { id: "plush", label: "娃娃機" },
-    { id: "taxrefund", label: "機場退稅" }
+    { id: "taxrefund", label: "機場退稅" },
+    { id: "glasses", label: "配眼鏡" }
   ];
 
   function renderAppendixTabContent(tabId) {
@@ -1002,13 +1062,14 @@
         ${quickBrief("4 間旅館已訂：Day0 那覇西、Day1–2 本部、Day3 北谷、Day4 那霸；Day5 返台住自家。")}
         ${extRows(rows)}</article>`;
     }
-    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund }[tabId];
+    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund, glasses: guideExtras.appendixGlasses }[tabId];
     if (!special) return "";
     const briefs = {
       rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘或輕便雨衣，8 人份先在台灣買好帶去。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
       plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。",
-      taxrefund: "只先裝 PIE VAT，買到 PIE 當日店內／櫃檯申請；託運前 3F 海關確認（領現金走 KIOSK，VJW 綠色完成同效）→ 出境後領現金或 App／線上退。"
+      taxrefund: "只先裝 PIE VAT，買到 PIE 當日店內／櫃檯申請；託運前 3F 海關確認（領現金走 KIOSK，VJW 綠色完成同效）→ 出境後領現金或 App／線上退。",
+      glasses: "OWNDAYS 為主；鍍膜當消耗品，付款前先問保固與單換鏡片價格。"
     };
     const bodyHtml = (special.sections || []).map((section) => `
         <h4 class="ext-subheading">${escapeHtml(section.heading)}</h4>${bodyList(section.body)}`).join("");
