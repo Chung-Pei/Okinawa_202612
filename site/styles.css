@@ -333,6 +333,20 @@ h1 em { color: var(--teal); font-style: normal; }
 .timeline-tag { display: inline-flex; margin-top: 0.52rem; padding: 0.24rem 0.5rem; color: var(--teal-deep); background: var(--teal-soft); border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 700; }
 .timeline-item.is-conditional .timeline-tag { color: #8a4c0c; background: var(--orange-soft); }
 .timeline-item.is-note .timeline-tag { color: #245274; background: var(--blue-soft); }
+.timeline-info { margin-top: 0.65rem; }
+.timeline-info-button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.5rem 0.85rem; color: #fff; background: var(--teal-deep); border: 1px solid var(--teal-deep); border-radius: var(--radius-button); font: inherit; font-size: 0.94rem; font-weight: 800; cursor: pointer; }
+.timeline-info-button::after { width: 0.5rem; height: 0.5rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform 160ms var(--ease-luxury); content: ""; }
+.timeline-info-button[aria-expanded="true"]::after { transform: rotate(225deg); }
+.timeline-info-button:hover { background: var(--teal); }
+.timeline-info-button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.timeline-info-panel { margin-top: 0.65rem; padding: 0.9rem; background: var(--panel-subtle); border: 1px solid var(--line-subtle); border-radius: var(--radius-sm); }
+.timeline-info-panel h3 { margin: 0 0 0.35rem; color: var(--navy); font-size: 1rem; line-height: 1.45; }
+.info-panel-intro { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.88rem; }
+.info-panel-section { padding: 0.65rem 0; border-top: 1px solid var(--line-subtle); }
+.info-panel-section:first-of-type { padding-top: 0; border-top: 0; }
+.info-panel-section h4 { margin: 0 0 0.3rem; color: var(--teal-deep); font-size: 0.95rem; line-height: 1.5; }
+.info-panel-section ul { margin: 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: 0.94rem; line-height: 1.65; }
+.info-panel-note { margin: 0.75rem 0 0; padding-top: 0.7rem; color: var(--muted); border-top: 1px solid var(--line-subtle); font-size: 0.9rem; line-height: 1.65; }
 
 .lodging-card { display: grid; gap: 0.65rem; margin-top: 1rem; }
 .lodging-name { margin: 0; color: var(--navy); font-size: 1.08rem; font-weight: 700; }

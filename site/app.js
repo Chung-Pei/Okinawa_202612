@@ -144,8 +144,27 @@
     return extParagraphs(body);
   };
 
+  function renderInfoPanel(panel, panelId) {
+    if (!panel) return "";
+    const sections = (panel.sections || []).map((section) => `
+      <section class="info-panel-section">
+        <h4>${escapeHtml(section.heading)}</h4>
+        <ul>${(section.lines || []).map((line) => `<li>${escapeHtml(line)}</li>`).join("")}</ul>
+      </section>`).join("");
+    return `
+      <div class="timeline-info">
+        <button type="button" class="timeline-info-button" aria-expanded="false" aria-controls="${panelId}">${escapeHtml(panel.buttonLabel || "詳細資訊")}</button>
+        <div class="timeline-info-panel" id="${panelId}" hidden>
+          ${panel.title ? `<h3>${escapeHtml(panel.title)}</h3>` : ""}
+          ${panel.intro ? `<p class="info-panel-intro">${escapeHtml(panel.intro)}</p>` : ""}
+          ${sections}
+          ${panel.note ? `<p class="info-panel-note">${escapeHtml(panel.note)}</p>` : ""}
+        </div>
+      </div>`;
+  }
+
   function renderTimeline(day) {
-    $("#timeline").innerHTML = day.schedule.map((item) => {
+    $("#timeline").innerHTML = day.schedule.map((item, index) => {
       const detail = item.detail || "";
       const detailHtml = `<p class="timeline-detail">${escapeHtml(detail)}</p>`;
       return `
@@ -156,10 +175,20 @@
           <div class="timeline-title">${escapeHtml(item.title)}</div>
           ${detailHtml}
           ${item.image ? `<figure class="timeline-figure"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.caption || item.title)}" loading="lazy" /><figcaption>${escapeHtml(item.image.caption || "")}</figcaption></figure>` : ""}
+          ${renderInfoPanel(item.infoPanel, `timeline-info-${day.id}-${index}`)}
           <span class="timeline-tag">${escapeHtml(item.tag)}</span>
         </div>
       </article>`;
     }).join("");
+    $("#timeline").querySelectorAll(".timeline-info-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const panel = document.getElementById(button.getAttribute("aria-controls"));
+        if (!panel) return;
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded", String(!expanded));
+        panel.hidden = expanded;
+      });
+    });
   }
 
   function renderLodging(lodging) {
