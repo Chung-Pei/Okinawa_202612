@@ -109,7 +109,7 @@ window.RESTAURANT_GUIDE = {
               dietary: "南義料理",
               address: "瀨長174-5（Umikaji Terrace 旁獨立店面）",
               phone: "098-851-1101",
-              hours: "週五午餐 11:30–15:30",
+              hours: "11:30–22:00（通し営業）",
               highlights: ["瑪格麗特披薩", "番茄義大利麵", "海景氣氛"],
               detail: "瑪格麗特披薩、番茄義大利麵等無肉選項；海景氣氛好。",
               caution: "價位偏高；目前未預定，點餐時確認醬汁無魚介高湯。",
@@ -124,7 +124,7 @@ window.RESTAURANT_GUIDE = {
           time: "19:30–21:00",
           location: "本部町 Hanasaki Marche 周邊",
           fit: "PDF v16 時段適配",
-          strategy: "海邦丸晚餐現場排隊提早到為主線；Pizzeria Ukauka 為備案。",
+          strategy: "以海邦丸、world kitchen 兩間為主（皆 Hanasaki Marche 內、步行可達）。皆未預定。",
           options: [
             {
               rank: "①首選",
@@ -133,7 +133,7 @@ window.RESTAURANT_GUIDE = {
               dietary: "海鮮餐廳；需客製",
               address: "本部町山川1421-1（Hanasaki Marche 館內，住宿隔壁、步行可達）",
               phone: "0980-48-3343",
-              hours: "週五 11:30–15:00／17:30–21:00（週四店休）",
+              hours: "午餐 11:00–15:00（L.O. 14:30）／晚餐 17:30–21:00（L.O.）",
               highlights: ["本區評分最高", "住宿隔壁步行可達"],
               detail: "Hanasaki Marche 館內，住宿隔壁、步行可達，本區評分最高。",
               caution: "晚餐不接受訂位，現場排隊請提早到；午餐部分時段可電話預約（0980-48-3343）。素食靠客製，點餐時說明需求。",
@@ -141,18 +141,15 @@ window.RESTAURANT_GUIDE = {
               query: "海人料理 海邦丸 本部町"
             },
             {
-              rank: "②備案",
-              name: "Pizzeria Ukauka",
-              rating: "HappyCow 3.5",
-              dietary: "義式披薩",
-              address: "本部町瀬底2281-1（瀨底島，車程約 10–15 分鐘）",
-              phone: "0980-47-4774",
-              hours: "週五 11:30–16:00／18:30–21:00（建議再確認）",
-              highlights: ["vegan marinara pizza", "海景披薩店"],
-              detail: "HappyCow 記載 vegan marinara pizza 的海景披薩店。",
-              caution: "HappyCow 3.5，僅列備案；電話確認當日晚間營業與 8 人座位。",
-              instagram: "https://www.instagram.com/pizzeriaukauka",
-              query: "Pizzeria Ukauka 瀨底島"
+              rank: "②主方案",
+              name: "world kitchen",
+              dietary: "海外料理・無官方素食標示",
+              address: "本部町山川1421-5（オキナワ ハナサキマルシェ內，飯店步行可達）",
+              hours: "11:00–20:30（L.O.）",
+              highlights: ["飯店步行可達", "漢堡・Kebab・咖哩・Tacos"],
+              detail: "海外料理：漢堡、Kebab、薯條、印度咖哩、Tacos 等；與海邦丸同館，可分桌各取所需。",
+              caution: "無官方素食標示，咖哩可能含洋蔥、蒜及動物性高湯，不能當台灣素保證選項；19:30 到店可行，勿拖過 20:30 L.O.。未預定。",
+              query: "world kitchen ハナサキマルシェ 本部町"
             }
           ]
         }
@@ -164,9 +161,9 @@ window.RESTAURANT_GUIDE = {
           id: "day2-lunch",
           label: "午餐",
           time: "13:40–15:00",
-          location: "古宇利島・今帰仁",
+          location: "本部町・古宇利島・今帰仁",
           fit: "離館後承接",
-          strategy: "L LOTA ＞ Earthful Burger（離島後車程約 10 分，僅土日營業）。",
+          strategy: "L LOTA ＞ Earthful Burger（離島後車程約 10 分，僅土日營業）；蒜蝦兩家僅副標示供葷食者順路可選，不動主行程。",
           options: [
             {
               rank: "①首選",
@@ -175,7 +172,7 @@ window.RESTAURANT_GUIDE = {
               dietary: "創作料理・野菜料理",
               address: "今帰仁村古宇利466-1（One Suite Hotel & Resort 內）",
               phone: "0980-51-5031",
-              hours: "午餐 12:00–15:30（L.O. 14:30），週四定休；12/19（六）正常營業",
+              hours: "午餐 12:00–15:00（L.O. 14:30），週四定休；12/19（六）正常營業",
               highlights: ["有機蔬菜", "全席海景", "兒童椅"],
               detail: "古宇利地產有機蔬菜，廚師可配合調整；全席海景、有兒童椅。午餐約 ¥3,000–3,999／人。",
               caution: "目前僅列參考、未預定；13:40 抵達，距 L.O. 14:30 約 50 分。",
@@ -194,6 +191,34 @@ window.RESTAURANT_GUIDE = {
               caution: "不在古宇利島上，離島後需再開約 10 分鐘；僅土日營業（Day2 週六適用，平日不開）；僅 15 席，目前未預定。",
               instagram: "http://www.instagram.com/earthfulcafe",
               query: "Earthful Burger 今帰仁村"
+            },
+            {
+              rank: "副標示",
+              name: "Crazy Garlic Shrimp 8",
+              rating: "★4.9",
+              dietary: "蒜蝦・葷食（含五辛）",
+              address: "本部町谷茶29-70（水納島渡船場對面）",
+              phone: "090-5220-2021",
+              hours: "8:00–16:00，不定休",
+              highlights: ["餐車外帶", "美麗海南下順路", "停車約10台"],
+              detail: "渡久地港旁餐車，外帶為主、全6席；美麗海開車約10分，往古宇利島幾乎不繞路。",
+              caution: "僅13:00準時離館才停10–15分；延誤或排隊直接跳過，不壓縮L LOTA。非素食選項；不定休，當天以官方公告為準。",
+              query: "Crazy Garlic Shrimp 8 本部町谷茶29-70"
+            },
+            {
+              rank: "副標示",
+              name: "KOURI SHRIMP",
+              rating: "★4.8",
+              dietary: "蒜蝦・葷食（含五辛）",
+              address: "今帰仁村古宇利314",
+              phone: "0980-56-1242",
+              hours: "11:00–16:00（內用至15:00，之後僅外帶），不定休",
+              highlights: ["距L LOTA約200公尺", "官方App行動點餐"],
+              detail: "古宇利島蒜蝦名店；座位不接受預約，App當日11:00起受理行動點餐並選取餐時間。",
+              caution: "常排隊，不現場排隊，以免撞15:05海洋塔；非素食選項；不定休，當天以官方公告為準。官網不能直接點餐，行動點餐須先下載官方App（11:00起受理）。",
+              website: "https://lovesokinawa.co.jp/",
+              links: [{label:"iOS App",url:"https://apps.apple.com/jp/app/kouri-shrimp-%E3%82%B3%E3%82%A6%E3%83%AA%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%B3%E3%83%97/id1669443441"},{label:"Android App",url:"https://play.google.com/store/apps/details?id=com.newuplink.chain.tac906564"}],
+              query: "KOURI SHRIMP 古宇利314"
             }
           ]
         },
@@ -203,10 +228,34 @@ window.RESTAURANT_GUIDE = {
           time: "18:00",
           location: "本部町（阿拉馬海納附近）",
           fit: "參考主方案",
-          strategy: "TO-PU（有ベジタリアンメニュー）為主；涮涮鍋為備案。兩家僅列參考、先不預定；到店時指定昆布鍋底、獨立鍋具。",
+          strategy: "超市採買晚餐為主（サンエーV21もとぶ食品館首選、かねひで備選）；TO-PU、涮涮鍋僅列參考。皆未預定。",
           options: [
             {
-              rank: "①首選",
+              rank: "①主方案・超市",
+              name: "サンエーV21もとぶ食品館",
+              dietary: "超市便當・熟食（葷素自選）",
+              address: "本部町谷茶29-62",
+              phone: "0980-47-7600",
+              hours: "9:00–23:00",
+              highlights: ["便當熟食充實", "距飯店車程約8分", "平面停車場"],
+              detail: "古宇利回程經本部町南段順路採買，回飯店用餐；素食者挑飯糰、沙拉、豆腐等，成分現場看標示。",
+              caution: "超市熟食常含鰹だし或五辛，嚴格素食先看成分標示。",
+              query: "サンエーV21もとぶ食品館"
+            },
+            {
+              rank: "②超市備選",
+              name: "タウンプラザかねひで もとぶ美ら海市場",
+              dietary: "超市便當・熟食（葷素自選）",
+              address: "本部町大浜876-13",
+              phone: "0980-47-2481",
+              hours: "7:00–23:00",
+              highlights: ["在地熟食", "距飯店車程約8–10分", "有停車場"],
+              detail: "便當、麵包與在地熟食；サンエー不順路或想換口味時用。",
+              caution: "嚴格素食先看成分標示。",
+              query: "タウンプラザかねひで もとぶ美ら海市場"
+            },
+            {
+              rank: "③參考",
               name: "沖縄料理と島どうふ TO-PU",
               rating: "★4.6",
               dietary: "ベジタリアンメニューあり",
@@ -220,17 +269,17 @@ window.RESTAURANT_GUIDE = {
               query: "沖縄料理と島どうふ TO-PU 本部町"
             },
             {
-              rank: "②",
+              rank: "④參考",
               name: "沖縄しゃぶしゃぶ もとぶ美ら海店",
               rating: "",
               dietary: "葷素共桌",
               address: "本部町浜元335-1 ワンダーランド北棟 2-A",
               phone: "050-1725-9775",
-              hours: "11:00–23:00（每日）涵蓋晚餐",
+              hours: "11:00–22:00（L.O. 21:00），完全予約制",
               highlights: ["昆布湯底涮蔬菜", "方便幼兒分食"],
               detail: "葷素共桌：素食者用昆布湯底涮蔬菜、豆腐、菇類，方便幼兒分食。",
-              caution: "目前未預定；到店時告知素食人數與「昆布だし希望」。",
-              instagram: "https://www.instagram.com/churaumi_nikusho/",
+              caution: "完全予約制（TableCheck）、套餐制每人一份，不能直接到店；未預約不可當備案。",
+              instagram: "https://www.instagram.com/okishabu_motobu/",
               query: "沖縄しゃぶしゃぶ もとぶ美ら海店"
             }
           ]
@@ -324,10 +373,10 @@ window.RESTAURANT_GUIDE = {
               dietary: "約半數素食",
               address: "北谷町美浜3-1-10 1F",
               phone: "098-926-1888",
-              hours: "週日 08:00–21:00（L.O. 20:30）",
+              hours: "週日 08:00–20:30",
               highlights: ["純素起司塔可", "豆腐 chorizo", "免費蔬菜湯＋salsa 自助吧"],
               detail: "約半數菜單為素食；附免費蔬菜湯＋salsa 自助吧；親子友善。",
-              caution: "目前未預定；距 Depot Island 核心區步行稍遠。",
+              caution: "目前未預定；距 Depot Island 核心區步行稍遠；週日 20:30 打烊，20:30 飯店集合須提前離店。",
               instagram: "https://www.instagram.com/esparzastacosandcoffee/",
               query: "Esparza's Tacos & Coffee 北谷町"
             },
@@ -454,7 +503,7 @@ window.RESTAURANT_GUIDE = {
           time: "18:00",
           location: "國際通（步行自 HOTEL ANTEROOM NAHA 前島前往）",
           fit: "國際通（步行可達）",
-          strategy: "Tamatebako 為唯一「純素＋4.7 星＋週一晚間營業」；建議鎖定。",
+          strategy: "自由吃：素食者 Tamatebako（純素）；葷食者可選國際通一蘭拉麵（24小時）。皆未預定。",
           options: [
             {
               rank: "①首選",
@@ -463,10 +512,10 @@ window.RESTAURANT_GUIDE = {
               dietary: "純素餐廳",
               address: "那覇市牧志3-10-7",
               phone: "098-943-2567",
-              hours: "週一 17:00–23:00（週三・四定休）",
+              hours: "18:00–21:30（L.O. 21:00）；定休日未公布，現場確認",
               highlights: ["laksa", "花生豆腐", "海葡萄"],
               detail: "國際通周邊評分最高的純素餐廳；台灣五辛素安心。",
-              caution: "不接受訂位，現場候位；店面小一人經營，17:00 自飯店出發，抵達國際通後先去候位；有幼兒可坐但空間較擠。",
+              caution: "18:00 開店、不接受訂位；店面小一人經營，建議開店前後抵達候位；有幼兒可坐但空間較擠。",
               website: "https://www.tamatebako-okinawa.com/",
               query: "Tamatebako 那覇市牧志"
             },
@@ -497,6 +546,18 @@ window.RESTAURANT_GUIDE = {
               caution: "僅列參考、未預定；晚餐單一套餐制、¥8,000–9,999／人，素食對應需先向店家確認。",
               website: "https://kuninda.jp/",
               query: "くにんだ 那覇市松尾"
+            },
+            {
+              rank: "自由吃・葷食",
+              name: "天然とんこつラーメン 一蘭 那覇国際通り店",
+              dietary: "豚骨拉麵・葷食",
+              address: "那霸市牧志1-2-24 琉球セントラルビル B1F",
+              phone: "050-1808-9468",
+              hours: "24小時（官方保留臨時調整）",
+              highlights: ["國際通上", "73個味集中櫃檯席"],
+              detail: "天然豚骨湯一蘭；無桌席，適合葷食者自由吃，不適合全團圍桌。",
+              caution: "不是素食選項；未預定，現場候位。",
+              query: "一蘭 那覇国際通り店"
             }
           ]
         }
@@ -510,7 +571,7 @@ window.RESTAURANT_GUIDE = {
           time: "12:30",
           location: "iias 沖繩豐崎購物中心",
           fit: "還車後同一商場",
-          strategy: "Crazy Spice ＞ Tacorice Cafe きじむなぁ；還車後不再移車。",
+          strategy: "Crazy Spice ＞ Tacorice Cafe きじむなぁ ＞ 1F AEON 超市熟食；還車後不再移車。",
           options: [
             {
               rank: "①首選",
@@ -538,6 +599,18 @@ window.RESTAURANT_GUIDE = {
               caution: "不需訂位；主動用日文溝通語確認是否含五辛與魚高湯。",
               website: "https://www.omutaco.com/",
               query: "タコライスカフェ きじむなぁ イーアス沖縄豊崎"
+            },
+            {
+              rank: "③超市",
+              name: "イオンスタイル豊崎（iias 1F AEON 超市）",
+              dietary: "超市便當・熟食（葷素自選）",
+              address: "豐見城市豊崎3-35 iias沖縄豊崎 1F",
+              phone: "098-996-1315",
+              hours: "超市 9:00–22:00；Food Service 10:00–22:00（L.O. 21:00）",
+              highlights: ["便當熟食", "沖繩天婦羅", "店內餐飲"],
+              detail: "便當、熟食、三明治與 Food Service；用餐區現場確認。",
+              caution: "嚴格素食先看成分標示。",
+              query: "イオンスタイル豊崎"
             }
           ]
         },

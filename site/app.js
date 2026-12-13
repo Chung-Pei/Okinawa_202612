@@ -413,6 +413,7 @@
           <p class="restaurant-caution"><strong>注意</strong>${escapeHtml(option.caution || "出發前再次確認營業與素食條件。")}</p>
           <div class="restaurant-actions">
             ${option.website ? `<a class="restaurant-link" href="${escapeHtml(option.website)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5m0-5-8 8" /><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>${escapeHtml(option.websiteLabel || "官方網站")}</a>` : ""}
+            ${(option.links||[]).map(l=>`<a class="restaurant-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener">${escapeHtml(l.label)}</a>`).join("")}
             ${option.phone ? `<a class="restaurant-link" href="tel:${escapeHtml(option.phone)}" aria-label="撥打 ${escapeHtml(option.name)} 電話"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.7 4.5 5.4 5.8a2 2 0 0 0-.9 2.4c1.7 5.3 5.9 9.5 11.2 11.2a2 2 0 0 0 2.4-.9l1.3-2.3-3.6-2.4-1.5 1.5a13.2 13.2 0 0 1-5.7-5.7l1.5-1.5-2.4-3.6Z" /></svg>電話</a>` : ""}
             ${option.instagram ? `<a class="restaurant-link" href="${escapeHtml(option.instagram)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="12" cy="12" r="3.6" /><circle cx="16.6" cy="7.4" r="1.1" /></svg>IG</a>` : ""}
             ${option.query ? `<a class="restaurant-link restaurant-link-map" href="${escapeHtml(mapHref)}" target="_blank" rel="noopener"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" /><circle cx="12" cy="10" r="2" /></svg>Google Maps</a>` : ""}
@@ -929,7 +930,8 @@
     { id: "lodging", label: "行前查核" },
     { id: "rain", label: "雨天備案" },
     { id: "lingerie", label: "內衣店" },
-    { id: "plush", label: "娃娃機" }
+    { id: "plush", label: "娃娃機" },
+    { id: "taxrefund", label: "機場退稅" }
   ];
 
   function renderAppendixTabContent(tabId) {
@@ -971,12 +973,13 @@
         ${quickBrief("4 間旅館已訂：Day0 那覇西、Day1–2 本部、Day3 北谷、Day4 那霸；Day5 返台住自家。")}
         ${extRows(rows)}</article>`;
     }
-    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush }[tabId];
+    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund }[tabId];
     if (!special) return "";
     const briefs = {
       rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘或輕便雨衣，8 人份先在台灣買好帶去。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
-      plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。"
+      plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。",
+      taxrefund: "只先裝 PIE VAT，買到 PIE 當日店內／櫃檯申請；託運前 3F 海關確認（領現金走 KIOSK，VJW 綠色完成同效）→ 出境後領現金或 App／線上退。"
     };
     const bodyHtml = (special.sections || []).map((section) => `
         <h4 class="ext-subheading">${escapeHtml(section.heading)}</h4>${bodyList(section.body)}`).join("");

@@ -37,7 +37,7 @@
 
 行程資料集中在 `site/data/trip-data.js`，日後只需更新該檔案即可調整行程、住宿、路線與聯絡資訊。官方來源連結也列在網站底部，適合出發前重新確認航班、景點公告、住宿政策與租車資訊。
 
-本版保留未來日期與尚未公告資訊的條件式提示：JUNGLIA 開園／票務、航班、餐廳預約、景點營業時間與停車都應在出發前再確認。Day 4 晚餐首選 Tamatebako（8 人需提前訂位）；Day 0 改住 Y's Inn 那霸小祿駅前；Day 4-5 改住 HOTEL ANTEROOM NAHA；Day 5 先到 OTS 還車（兩台車分別辦理），再步行至相鄰 iias／DMM，iias→機場才依 A/B 航班選計程車或公共交通。
+航班、餐廳預約、景點營業時間與停車都應在出發前再確認。Day 3 A 隊自由行、B 隊照行程走；Day 4 晚餐自由吃，Tamatebako 不接受訂位、現場候位；Day 0 住 Nest Hotel 那覇西，Day 4 晚住 HOTEL ANTEROOM NAHA；Day 5 先到 OTS 還車，再步行至相鄰 iias／DMM，之後前往那霸機場。
 
 ## 本機預覽
 
