@@ -281,6 +281,7 @@
           ${lodging.phone ? `<a class="contact-chip" href="tel:${escapeHtml(lodging.phone)}" aria-label="撥打 ${escapeHtml(lodging.name)} 電話"><svg class="ui-icon contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.7 4.5 5.4 5.8a2 2 0 0 0-.9 2.4c1.7 5.3 5.9 9.5 11.2 11.2a2 2 0 0 0 2.4-.9l1.3-2.3-3.6-2.4-1.5 1.5a13.2 13.2 0 0 1-5.7-5.7l1.5-1.5-2.4-3.6Z" /></svg><span>電話 ${escapeHtml(lodging.phone)}</span></a>` : ""}
           ${lodging.map ? `<a class="contact-chip" href="${escapeHtml(googlePlaceUrl(lodging.map))}" target="_blank" rel="noopener"><svg class="ui-icon contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" /><circle cx="12" cy="10" r="2" /></svg><span>地圖</span></a>` : ""}
           ${lodging.parking ? `<details class="parking-details"><summary class="contact-chip"><span aria-hidden="true">🅿️</span><span>停車資訊</span></summary><p class="parking-body">${escapeHtml(lodging.parking)}</p></details>` : ""}
+          ${lodging.bath ? `<details class="parking-details"><summary class="contact-chip"><span aria-hidden="true">♨️</span><span>大浴場</span></summary><p class="parking-body">${escapeHtml(lodging.bath)}</p></details>` : ""}
         </div>
         ${lodging.email ? `<a class="contact-chip" href="mailto:${escapeHtml(lodging.email)}"><svg class="ui-icon contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg><span>Email ${escapeHtml(lodging.email)}</span></a>` : ""}
         <p class="lodging-note">${escapeHtml(lodging.note)} · ${escapeHtml(lodging.source)}</p>
@@ -1058,7 +1059,7 @@
       const items = (appendix.drivingDocs || []).map((d) =>
         `<li${d.warn ? ' class="is-warn"' : ""}><strong>${escapeHtml(d.doc)}</strong>：${escapeHtml(d.note)}</li>`).join("");
       return `<article class="ext-panel"><h3>駕駛文件</h3>
-        ${quickBrief("護照＋台灣駕照正本＋日文譯本，每位駕駛各一套；台灣國際駕照在日本不適用；譯本規費 NT$100，建議出發前 2 週辦理。")}
+        ${quickBrief("護照＋台灣駕照正本＋日文譯本，每位駕駛各一套；台灣國際駕照在日本不適用；譯本已辦，正本要帶。")}
         <ul class="ext-list">${items}</ul></article>`;
     }
     if (tabId === "lodging") {
@@ -1073,7 +1074,7 @@
     const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund, glasses: guideExtras.appendixGlasses }[tabId];
     if (!special) return "";
     const briefs = {
-      rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；折疊傘或輕便雨衣，8 人份先在台灣買好帶去。",
+      rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；推車判定見各日時間軸，裝備見行前清單。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
       plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。",
       taxrefund: "只先裝 PIE VAT，買到 PIE 當日店內／櫃檯申請；託運前 3F 海關確認（領現金走 KIOSK，VJW 綠色完成同效）→ 出境後領現金或 App／線上退。",
