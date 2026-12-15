@@ -1,4 +1,4 @@
-const CACHE_NAME = "okinawa-leader-pwa-v16-22";
+const CACHE_NAME = "okinawa-leader-pwa-v16-23";
 const APP_SHELL = [
   "./",
   "./index.html",
