@@ -1029,7 +1029,8 @@
     { id: "lingerie", label: "內衣店" },
     { id: "plush", label: "娃娃機" },
     { id: "taxrefund", label: "機場退稅" },
-    { id: "glasses", label: "配眼鏡" }
+    { id: "glasses", label: "配眼鏡" },
+    { id: "shoes", label: "買鞋建議" }
   ];
 
   function renderAppendixTabContent(tabId) {
@@ -1071,19 +1072,26 @@
         ${quickBrief("4 間旅館已訂：Day0 那覇西、Day1–2 本部、Day3 北谷、Day4 那霸；Day5 返台住自家。")}
         ${extRows(rows)}</article>`;
     }
-    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund, glasses: guideExtras.appendixGlasses }[tabId];
+    const special = { rain: guideExtras.appendixRain, lingerie: guideExtras.appendixLingerie, plush: guideExtras.appendixPlush, taxrefund: guideExtras.appendixTaxRefund, glasses: guideExtras.appendixGlasses, shoes: guideExtras.appendixShoes }[tabId];
     if (!special) return "";
     const briefs = {
       rain: "12 月那霸月雨量約 100mm，6 天行程遇到 1–2 天下雨很正常；推車判定見各日時間軸，裝備見行前清單。",
       lingerie: "PEACH JOHN、aimerfeel、AMO'S STYLE 在浦添 PARCO CITY／那霸 Main Place 有門市；AMPHI、Salute 建議官網購買。",
       plush: "全沖繩 10 處夾娃娃機／扭蛋點；詳見下方條列。",
       taxrefund: "只先裝 PIE VAT，買到 PIE 當日店內／櫃檯申請；託運前 3F 海關確認（領現金走 KIOSK，VJW 綠色完成同效）→ 出境後領現金或 App／線上退。",
-      glasses: "OWNDAYS 為主；鍍膜當消耗品，付款前先問保固與單換鏡片價格。"
+      glasses: "OWNDAYS 為主；鍍膜當消耗品，付款前先問保固與單換鏡片價格。",
+      shoes: "29.0cm 寬楦店頭常沒貨，PARCO 先試、iias 時間最從容；先找 NB 880 v7 4E。"
     };
     const bodyHtml = (special.sections || []).map((section) => `
         <h4 class="ext-subheading">${escapeHtml(section.heading)}</h4>${bodyList(section.body)}`).join("");
+    const showCardHtml = special.showCard ? `
+      <div class="show-card">
+        <h4 class="ext-subheading">${escapeHtml(special.showCard.heading || "")}</h4>
+        <p class="show-card-ja" lang="ja">${escapeHtml(special.showCard.ja || "")}</p>
+        <p class="show-card-zh">${escapeHtml(special.showCard.zh || "")}</p>
+      </div>` : "";
     return `<article class="ext-panel"><h3>${escapeHtml(special.title || "")}</h3>
-      ${quickBrief(briefs[tabId] || "")}${bodyHtml}
+      ${showCardHtml}${quickBrief(briefs[tabId] || "")}${bodyHtml}
     </article>`;
   }
 

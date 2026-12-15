@@ -696,6 +696,10 @@ code { padding: 0.08rem 0.28rem; color: var(--teal-deep); background: var(--teal
 .ext-list li { margin-bottom: 0.45rem; font-size: 0.95rem; line-height: 1.65; color: var(--ink-soft); }
 .ext-list li.is-warn { color: #b33939; }
 .ext-list li.is-warn strong { color: #b33939; }
+.show-card { border: 2px solid var(--teal); border-radius: var(--radius-sm); padding: 0.9rem 1rem 1rem; margin-bottom: 1rem; background: #ffffff; }
+.show-card .ext-subheading { margin-top: 0; }
+.ext-panel .show-card-ja { margin: 0 0 0.7rem; font-size: 1.65rem; line-height: 1.65; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.ext-panel .show-card-zh { margin: 0; font-size: 0.88rem; line-height: 1.6; color: var(--muted); }
 .panel-subactions { display: flex; justify-content: flex-end; padding: 0 1rem; margin-bottom: 0.4rem; }
 .precheck-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.55rem; }
 .precheck-head .precheck-count { font-size: 0.85rem; color: var(--muted); }

@@ -319,7 +319,7 @@ schedule: [
 { group: "b", time: "08:30-09:30", title: "B 隊：海景早餐 THE CALIF KITCHEN OKINAWA", detail: "北谷町美浜 9-21，Depot Island Seaside 大樓 3F；08:00–22:00、早餐至 11:00；人均約 ¥1,500。已訂位（Google Maps 連結訂位）：6 大 2 小，08:30 入座；09:30 離開。", tag: "早餐", type: "source"},
 { group: "b", time: "09:55-10:15", title: "B 隊：A&W 牧港店", detail: "浦添市牧港 4-9-1；06:00–翌 02:00，停車 100 台。短停外帶薯條、咖啡。", tag: "外帶", type: "source"},
 { group: "b", time: "10:25-11:05", title: "B 隊：港川外人住宅", detail: "文青路線：外人住宅街區散步拍照。余白と、甘さ。10:00 開；oHacorté 10:30 開，可買燒菓子（水果塔與內用 11:30 起，不等）。多數店 11:00 後才開。下雨直接跳過、提前進 PARCO CITY；小雨想看一人陪小孩留車上、其餘 15 分鐘。", tag: "散步／拍照", type: "source"},
-{ group: "b", time: "11:15-14:45", title: "B 隊：PARCO CITY", detail: "サンエー浦添西海岸 PARCO CITY（浦添市西洲 3-1-1）；10:00–22:00，免費停車約 4,000 台。逛街補貨，含午餐。選立體停車場不淋雨。11:15 抵達先分流配眼鏡（OWNDAYS 2F 為主），其他人逛街／看午餐。", tag: "購物／午餐", type: "source", infoPanel: {
+{ group: "b", time: "11:15-14:45", title: "B 隊：PARCO CITY", detail: "サンエー浦添西海岸 PARCO CITY（浦添市西洲 3-1-1）；10:00–22:00，免費停車約 4,000 台。逛街補貨，含午餐。選立體停車場不淋雨。11:15 抵達先分流配眼鏡（OWNDAYS 2F 為主），其他人逛街／看午餐。買鞋見附錄「買鞋建議」。", tag: "購物／午餐", type: "source", infoPanel: {
 buttonLabel: "配眼鏡資訊",
 title: "OWNDAYS 配眼鏡（為主）",
 link: { label: "OWNDAYS PARCO CITY 官網", url: "https://www.owndays.com/jp/ja/shops/726" },
@@ -385,7 +385,7 @@ schedule: [
 { time: "09:00-09:20", title: "步行前往 iias、寄放行李", detail: "OTS 與 iias 相鄰，步行約 1–3 分。", tag: "步行", type: "source"},
 { time: "09:30-12:30", title: "A 隊 iias 購物中心／B 隊 DMM 水族館", detail: "iias 店舖 10:00–21:00；DMM 9:00–19:00，位於 iias 內；DMM 入場用樂享周遊券第 1 格兌換（3 歲免費）。自備推車可入 DMM；iias 借車限 24 個月以下，3 歲自備。", tag: "A/B 分組", type: "source"},
 { time: "12:30", title: "午餐（iias 內餐廳）", detail: "Crazy Spice 首選；Tacorice Cafe きじむなぁ 備案；1F AEON 超市（イオンスタイル豊崎，9:00–22:00）熟食也可選；還車後不再移車。", tag: "午餐", type: "conditional"},
-{ time: "13:30", title: "iias 採購、自由逛、西松屋", detail: "之後 A、B 隊分開前往機場。", tag: "A/B 分流", type: "source"},
+{ time: "13:30", title: "iias 採購、自由逛、西松屋", detail: "之後 A、B 隊分開前往機場。買鞋見附錄「買鞋建議」。", tag: "A/B 分流", type: "source"},
 { time: "14:30", title: "前往那霸機場", detail: "改叫一般計程車；各家庭分開叫車（3／2／3 人），現場排班或用 APP（GO／DiDi／Uber）。", tag: "A 隊／機場", type: "conditional"},
 { time: "14:50", title: "抵達那霸機場", detail: "距 16:50 起飛約 2 小時緩衝；退稅步驟與位置圖見本日「那霸機場退稅位置圖」條目。", tag: "A 隊", type: "source"},
 { time: "16:50-17:35", title: "MM929 回程航班", detail: "樂桃 MM929：那霸 16:50 起飛 → 桃園 17:35 抵達。A 隊回程比 B 隊早約 3.5 小時；A 隊 13:00 後分流、14:30 往機場。", tag: "A 隊／航班", type: "source"},
