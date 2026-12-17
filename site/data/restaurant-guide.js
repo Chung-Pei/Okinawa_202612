@@ -294,7 +294,7 @@ window.RESTAURANT_GUIDE = {
           time: "12:50–13:55",
           location: "名護市區（The Forest Mall Nago）",
           fit: "A隊名護午餐",
-          strategy: "藏壽司 沖縄名護店（くら寿司），停留 1 小時；與 B 隊同店會合。",
+          strategy: "藏壽司 沖縄名護店（くら寿司），停留 1 小時；已訂位 3 人、編號 263、13:00；與 B 隊同店會合。",
           options: [
             {
               rank: "①主案",
@@ -305,7 +305,7 @@ window.RESTAURANT_GUIDE = {
               hours: "11:00–23:00",
               highlights: ["一盤 ¥115 起", "停車 254 台", "199 席"],
               detail: "A 隊午餐；電話 0980-43-5207。",
-              caution: "",
+              caution: "已訂位 3 人，預約編號 263，13:00；到店在受付機選「予約あり」以編號報到。",
               query: "くら寿司 沖縄名護店"
             }
           ]

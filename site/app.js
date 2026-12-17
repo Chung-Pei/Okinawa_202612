@@ -14,7 +14,7 @@
     day0: { airport: "20:50", "nest-nishi": "抵達後" },
     day1: { ots: "10:20", umikaji: "12:00", gyomu: "13:40", manzamo: "15:10", kyoda: "16:30", ala: "18:00" },
     day2: { ala: "07:30", churaumi: "08:30", llota: "13:40", "kouri-tower": "15:05", "ala-return": "17:30" },
-    day3: { ala: "08:40", neopark: "09:30", "birthday-nago": "11:40", "kurazushi-nago": "13:00", "pineapple-park": "14:00", "starbucks-akemio": "15:20", "american-village": "17:00", lagent: "20:30" },
+    day3: { ala: "07:40", "tropical-dream": "09:00", "manatee-turtle": "10:10", "birthday-nago": "11:00出發", "kurazushi-nago": "13:00", "pineapple-park": "14:00", "starbucks-akemio": "15:20", "american-village": "17:00", lagent: "20:30" },
     day4: { lagent: "08:30 前", "calif-kitchen": "08:30", "aw-makiminato": "09:55", minatogawa: "10:25", "parco-city": "11:15", naminoue: "15:10", anteroom: "15:50", kokusai: "17:00" },
     day5: { anteroom: "07:30", "ots-return": "08:20", iias: "09:30", airport: "14:50" }
   };
